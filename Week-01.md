@@ -1,9 +1,9 @@
 ##### Tuesday January 29
 * Intro to Course, Class & Instructor
 * Student Past Experiences and Goals 
+* Review Syllabus
 * The 12 Principles of Animation
 * Screening: Persistence of Vision: Intro to Sequential Image Making
-* Review Syllabus
 
 ###### In Class:
 * Setup Github + Vimeo Accounts
