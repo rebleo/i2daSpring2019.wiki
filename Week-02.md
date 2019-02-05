@@ -22,4 +22,4 @@
 * Eddie, Ankita, & Aida -![Group 2 project](https://media.giphy.com/media/24FLZZxk82whAqWKpr/giphy.gif)
 
 
-*Jihee, Leesang, Nabeela-![Group 3 project] (https://jiheekim93.files.wordpress.com/2019/02/group-3.gif?w=740)
+*Jihee, Leesang, Nabeela-![Group 3 project] (https://jiheekim93.files.wordpress.com/2019/02/group-3.gif)
