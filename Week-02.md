@@ -15,5 +15,5 @@
 ###### Student Work:
 * rebeca + group - ![my project (donald glover)](https://media.giphy.com/media/Ojr9vupbS0v0GWDgxm/giphy.gif)
 * Group 1 (Jordany, Courteney, Lennox) ![](https://media.giphy.com/media/8YNiCkEYjKhHLOLT6F/giphy.gif)
-* Melisa D., Angela Y., Karina P. - ![Group 4](https://media.giphy.com/media/BWXw4qTcUd1DM6rhLt/giphy.gif)
+* Melisa D., Angela Y., Karina P. - ![Group 4](https://media.giphy.com/media/7NP1IiHpj9B9BjvXvB/giphy.gif)
 * Eddie, Ankita, & Aida -![Group 2 project](https://media.giphy.com/media/24FLZZxk82whAqWKpr/giphy.gif)
