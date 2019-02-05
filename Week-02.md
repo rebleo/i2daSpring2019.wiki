@@ -22,7 +22,7 @@
 * Eddie, Ankita, & Aida -![Group 2 project](https://media.giphy.com/media/24FLZZxk82whAqWKpr/giphy.gif)
 
 
-*Jihee, Leesang, Nabeela -![Group 3](https://media.giphy.com/media/5UxEUwuLDHqJRuXZic/giphy.gif)
+* Jihee, Leesang, Nabeela -![Group 3](https://media.giphy.com/media/5UxEUwuLDHqJRuXZic/giphy.gif)
 
 
 * Rida, Ashley, Mauricio -![Group 5 project] (https://media.giphy.com/media/5UxEUwuLDHqJRuXZic/giphy.gif)
