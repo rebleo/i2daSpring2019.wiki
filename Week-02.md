@@ -14,3 +14,4 @@
 
 ###### Student Work:
 * rebeca + group - ![my project (donald glover)](https://media.giphy.com/media/Ojr9vupbS0v0GWDgxm/giphy.gif)
+* Group 1 (Jordany, Courteney, Lennox) [https://giphy.com/gifs/8YNiCkEYjKhHLOLT6F]
