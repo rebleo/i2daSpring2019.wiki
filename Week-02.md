@@ -16,4 +16,4 @@
 * rebeca + group - ![my project (donald glover)](https://media.giphy.com/media/Ojr9vupbS0v0GWDgxm/giphy.gif)
 * Group 1 (Jordany, Courteney, Lennox) ![](https://media.giphy.com/media/8YNiCkEYjKhHLOLT6F/giphy.gif)
 * Melisa D., Angela Y., Karina P. -![Group 4](https://kariestsda1.tumblr.com/post/182589045022/group-4-melisa-d-angela-y-karina-p)
-* Eddie, Ankita, & Aida -! [](https://media.giphy.com/media/24FLZZxk82whAqWKpr/giphy.gif)(Group 2 project)
+* Eddie, Ankita, & Aida -![Group 2 project](https://media.giphy.com/media/24FLZZxk82whAqWKpr/giphy.gif)
