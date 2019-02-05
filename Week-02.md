@@ -8,6 +8,6 @@
 ##### Resources:
 ###### Assignment:
 * Read: [Richard Williams Excerpt from The Animator's Survival Guide](http://oldobjectsnewideas.com/_reading/richardWilliams.pdf)
-* Watch: Understanding Comics Chapters 1 – 3
+* Watch: 
 * In the space below 
 ###### Student Work:
