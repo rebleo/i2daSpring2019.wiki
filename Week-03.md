@@ -7,6 +7,7 @@
 
 ***
 ##### Resources:
+* [Class Notes](https://github.com/rebleo/i2daSpring2019/blob/master/Week02.pdf)
 * [Photoshop Keyboard Shortcuts](https://helpx.adobe.com/photoshop/using/default-keyboard-shortcuts.html)
 * [How to Create an Animated Gif in Photoshop](https://www.google.com/search?hl=en&q=making%20gifs%20in%20photoshop)
 
