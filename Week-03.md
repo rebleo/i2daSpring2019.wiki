@@ -1,5 +1,7 @@
 ##### Tuesday February 19
 * No Class Tuesday February 12 - Lincoln's Birthday
+* The Little Island Discussion
+* Bouncing Ball HW Discussion
 * Screening: Loops
 * Project 1 Studio
 
