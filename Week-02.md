@@ -25,4 +25,4 @@
 *Jihee, Leesang, Nabeela- [Group 3 Project](https://jiheekim93.files.wordpress.com/2019/02/group-3.gif)
 
 
-* Rida, Ashley, Mauricio -![Group 5 project] (https://wordpress.com/post/ashleymyersart.wordpress.com/11)
+* Rida, Ashley, Mauricio -![Group 5 project] (https://media.giphy.com/media/5UxEUwuLDHqJRuXZic/giphy.gif)
