@@ -9,7 +9,7 @@
 ***
 ###### Assignment: Due February 19
 * Read: [Richard Williams Excerpt from The Animator's Survival Guide](http://oldobjectsnewideas.com/_reading/richardWilliams.pdf)
-* Either by hand (then digitize) or digitally - create an animation, frame by frame that follows the bouncing ball example in Williams' text. Export it as a gif - post your animated sketch online + [please link to nxt week's wiki](https://github.com/rebleo/i2daSpring2019/wiki/Week-03#bouncing-ball-gifs) - this may require you to set up a blog!! - if you post on Google Docs - MAKE SURE THE LINK YOU POST IS PUBLIC. .
+* Either by hand (then digitize) or digitally - create an animation, frame by frame that follows the bouncing ball example in Williams' text. Export it as a gif - post your animated sketch online + [please link to nxt week's wiki](https://github.com/rebleo/i2daSpring2019/wiki/Week-03#bouncing-ball-gifs) - this may require you to set up a blog!! - if you post on Google Docs - MAKE SURE THE LINK YOU POST IS PUBLIC!
 * Watch: [The Little Island](https://www.youtube.com/watch?v=NXiC5PkT3Oo)- Richard Williams, 1958
 
 ###### Student Work:
