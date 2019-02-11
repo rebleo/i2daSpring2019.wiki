@@ -16,4 +16,3 @@
 
 ###### Bouncing Ball Gifs:
 
--Liela : [My first gif](https://artsyfartsyliela.wordpress.com/2019/02/10/first-gif/)
