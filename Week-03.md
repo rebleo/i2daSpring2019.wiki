@@ -19,4 +19,4 @@ Liela- [Gif](https://artsyfartsyliela.wordpress.com/2019/02/11/bird-eye/)
 
 * Lennox: ![](https://media.giphy.com/media/2tSj9OslocmsCzR5W4/giphy.gif)
 
-Mauricio: ![](https://mauriciogon17.tumblr.com/post/182748817290/hw2-attempt-4)
+Mauricio: [Gif](https://mauriciogon17.tumblr.com/post/182748817290/hw2-attempt-4)
