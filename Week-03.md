@@ -16,4 +16,4 @@
 
 ###### Bouncing Ball Gifs:
 Liela- [Gif](https://artsyfartsyliela.wordpress.com/2019/02/11/bird-eye/)
-Lennox: ![](https://media.giphy.com/media/2tSj9OslocmsCzR5W4/giphy.gif)
+*Lennox: ![](https://media.giphy.com/media/2tSj9OslocmsCzR5W4/giphy.gif)
