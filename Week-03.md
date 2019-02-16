@@ -21,4 +21,4 @@ Liela- [Gif](https://artsyfartsyliela.wordpress.com/2019/02/11/bird-eye/)
 
 Mauricio: [Gif Attempt#1](https://mauriciogon17.tumblr.com/post/182748817290/hw2-attempt-4) [Gif Attempt#2](https://mauriciogon17.tumblr.com/post/182688910170/attempt-3)
 
-#RidaAkram:https://media.giphy.com/media/5h5EsmrzwsmrfRxFJK/giphy.gif
+#RidaAkram:![](https://media.giphy.com/media/5h5EsmrzwsmrfRxFJK/giphy.gif)
