@@ -24,4 +24,4 @@ Mauricio: [Gif Attempt#1](https://mauriciogon17.tumblr.com/post/182748817290/hw2
 #RidaAkram:  
 ![](https://media.giphy.com/media/5h5EsmrzwsmrfRxFJK/giphy.gif)
 
-
+Angela: ![](https://weloveangela.tumblr.com/post/182876878781/hw2)
