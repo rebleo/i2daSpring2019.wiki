@@ -27,3 +27,6 @@ Mauricio: [Gif Attempt#1](https://mauriciogon17.tumblr.com/post/182748817290/hw2
 Angela: ![](https://media.giphy.com/media/2imYmdPl0QEUHUzTLx/giphy.gif)
 
 Jordany: ![](https://media.giphy.com/media/fCUCWM6cvacEYGj3T1/giphy.gif)
+
+Courteney: ![](https://giphy.com/stickers/7FgI7QHro0UlP1A5HI)
+
