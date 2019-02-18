@@ -28,5 +28,4 @@ Angela: ![](https://media.giphy.com/media/2imYmdPl0QEUHUzTLx/giphy.gif)
 
 Jordany: ![](https://media.giphy.com/media/fCUCWM6cvacEYGj3T1/giphy.gif)
 
-Courteney: ![](https://giphy.com/stickers/7FgI7QHro0UlP1A5HI)
-
+Courteney: ![](https://media.giphy.com/media/7FgI7QHro0UlP1A5HI/giphy.gif)
