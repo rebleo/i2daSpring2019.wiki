@@ -39,3 +39,5 @@ Karina: ![](https://media.giphy.com/media/5ULEbFEwnocqhxr1AV/giphy.gif)
 Aida: ![](https://media.giphy.com/media/4ad3Pys84Saj0nAn8x/giphy.gif)
 
 Eddie: ![](https://media.giphy.com/media/4Z9pgM203A1THMvDq0/giphy.gif)
+
+Jihee: ![](https://media.giphy.com/media/NRKMwRlyxAbmNSqjrL/giphy.gif)
