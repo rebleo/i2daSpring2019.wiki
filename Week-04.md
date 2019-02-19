@@ -1,5 +1,5 @@
 ##### Tuesday February 19
-* Project 1 - Loop Critique
+* Project 1 - Loop + Gif Critique
 
 
 ###### In Class:
