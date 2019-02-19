@@ -10,4 +10,4 @@
 ###### Assignment:
   * 
 
-###### Student Work:
+###### Project 1 - **Links** to Gif Projects:
