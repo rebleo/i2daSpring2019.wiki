@@ -47,3 +47,5 @@ Ankita: ![](https://media.giphy.com/media/uiZ5JHkVZ8ZFT1kxiY/giphy.gif)![](https
 Melisa: ![](https://66.media.tumblr.com/7869a089b5fadd1057170dd46eacb70d/tumblr_pn6j0sp3aJ1y76qfko1_1280.gif)
 [another attempt](https://66.media.tumblr.com/41745922c1be7401752470e148ff4d3f/tumblr_pn6hbrBTpN1y76qfko1_1280.gif)
 [final attempt](https://dilmen-animation.tumblr.com/post/182917698176/week-3-ball-animation-final-attempt)
+
+Kristine: ![](https://1.bp.blogspot.com/-SQLBPxVarLA/XGxJmciSoTI/AAAAAAAABNk/lPF9T6DzNhEsmTPFyAB1u18Re3VWsvg8QCLcBGAs/s320/2ball_kristine.gif)
