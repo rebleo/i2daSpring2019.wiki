@@ -37,3 +37,5 @@ Ashley: ![](https://media.giphy.com/media/7vA05AIj0aMDzJidma/giphy.gif)
 Karina: ![](https://media.giphy.com/media/5ULEbFEwnocqhxr1AV/giphy.gif)
 
 Aida: ![](https://media.giphy.com/media/4ad3Pys84Saj0nAn8x/giphy.gif)
+
+Eddie: ![](https://media.giphy.com/media/9Y1FT9kmOg0wv7bI58/giphy.gif)
