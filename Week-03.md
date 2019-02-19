@@ -33,3 +33,5 @@ Courteney: ![](https://media.giphy.com/media/7FgI7QHro0UlP1A5HI/giphy.gif)
 Refatul: ![](https://media.giphy.com/media/39vbEIGWgcjy413MsY/giphy.gif)
 
 Ashley: ![](https://media.giphy.com/media/7vA05AIj0aMDzJidma/giphy.gif)
+
+Karina: ![](https://media.giphy.com/media/5ULEbFEwnocqhxr1AV/giphy.gif)
