@@ -42,7 +42,8 @@ Eddie: ![](https://media.giphy.com/media/4Z9pgM203A1THMvDq0/giphy.gif)
 
 Jihee: ![](https://media.giphy.com/media/NRKMwRlyxAbmNSqjrL/giphy.gif)
 
-Ankita: ![](https://media.giphy.com/media/uiZ5JHkVZ8ZFT1kxiY/giphy.gif)
+Ankita: ![Gif #1](https://media.giphy.com/media/uiZ5JHkVZ8ZFT1kxiY/giphy.gif)
+[Gif #2] (https://media.giphy.com/media/muYsVfOV2qFylRw85x/giphy.gif)
 
 Melisa: ![](https://66.media.tumblr.com/7869a089b5fadd1057170dd46eacb70d/tumblr_pn6j0sp3aJ1y76qfko1_1280.gif)
 [another attempt](https://66.media.tumblr.com/41745922c1be7401752470e148ff4d3f/tumblr_pn6hbrBTpN1y76qfko1_1280.gif)
