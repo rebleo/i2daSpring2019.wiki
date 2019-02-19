@@ -41,3 +41,5 @@ Aida: ![](https://media.giphy.com/media/4ad3Pys84Saj0nAn8x/giphy.gif)
 Eddie: ![](https://media.giphy.com/media/4Z9pgM203A1THMvDq0/giphy.gif)
 
 Jihee: ![](https://media.giphy.com/media/NRKMwRlyxAbmNSqjrL/giphy.gif)
+
+Melisa: ![](https://66.media.tumblr.com/41745922c1be7401752470e148ff4d3f/tumblr_pn6hbrBTpN1y76qfko1_1280.gif)
