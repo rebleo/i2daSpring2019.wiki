@@ -12,7 +12,7 @@
 
 ###### Assignment:
 * Read: [Understanding Comics] Chapters 1 – 3
-* Your first project is due next week – Animated Gif Loops. Make 3 aesthetically AND conceptually inter-related animations. Think about the best use of the loop as a form. Each must be illustrated either digitally, or by hand + digitized and contain at least 10 individual frames (that's at least 30 drawings!). Consider the speed – remember: the more frames the slower a movement will appear. Upload them to your blog – post a link to the wiki.
+* Your first project is due next week – Animated Gif Loops. Make 3 aesthetically AND conceptually inter-related animations. Think about the best use of the loop as a form. Each must be illustrated either digitally, or by hand + digitized and contain at least 10 individual frames (that's at least 30 drawings!). Consider the speed – remember: the more frames the slower a movement will appear. Upload them to your blog – post a link to the wiki. (Note** do not attempt to open your gif in the Preview application - it won't work.)
 
 ###### Bouncing Ball Gifs:
 Liela- [Gif](https://artsyfartsyliela.wordpress.com/2019/02/11/bird-eye/)
