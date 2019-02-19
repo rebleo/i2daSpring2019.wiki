@@ -26,3 +26,5 @@
 
 
 * Rida, Ashley, Mauricio -![Group 5 project](https://media.giphy.com/media/7vzFl6TlCsSMApBqKY/giphy.gif)
+
+* Kristine , Liela, Refatul -![Group 6 project](https://1.bp.blogspot.com/-2mySOVQ2rhs/XGxWgYM0CLI/AAAAAAAAAnc/Mqrmt-hAXvIHKKK4HieMGxY-Axl_Ol8cACLcBGAs/w945-h600-p-k-no-nu/classwork_KLR.gif)
