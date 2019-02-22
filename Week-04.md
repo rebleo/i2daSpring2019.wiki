@@ -7,4 +7,4 @@
 ###### Project 1 - **Links** to Gif Projects:
 * Rebecca - [Untitled Gif Project](http://mywordpress.com)
 
-#RidaAkram - [Gif Project](https://rida190.blogspot.com/2019/02/3-animated-gifs.html)
+#RidaAkram - [3 Seasons Gif Project](https://rida190.blogspot.com/2019/02/3-animated-gifs.html)
