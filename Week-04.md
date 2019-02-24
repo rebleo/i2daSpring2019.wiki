@@ -10,3 +10,5 @@
 #RidaAkram - [3 Seasons Gif Project](https://rida190.blogspot.com/2019/02/3-animated-gifs.html)
 
 Mauricio - [LoopGif#1](https://mauriciogon17.tumblr.com/image/182965525560) [LoopGif#2](https://mauriciogon17.tumblr.com/image/182964008115) [LoopGif#3](https://mauriciogon17.tumblr.com/image/182962981295)
+
+Courteney - [Gif 1](https://courteneyartusa.tumblr.com/image/183028489829) [Gif 2](https://courteneyartusa.tumblr.com/image/183029986864) [Gif 3](https://courteneyartusa.tumblr.com/image/183031427699)
