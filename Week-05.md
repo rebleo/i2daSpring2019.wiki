@@ -1,7 +1,12 @@
 ##### Tuesday March 5
+* Stop Motion Pitch
+* The 12 Principles Presentation: Squash + Stretch and Anticipation – 
+Demo: How to Stop Motion w/ Onion Skinning
+Intro to Video Editing w/ Adobe Premiere
 
-
-###### In Class:
+Exercise:
+1) In groups of three, pitch and workshop your stop motion project ideas.
+2) Download the Stop Motion App and start doing tests shoots.
 
 
 ***
