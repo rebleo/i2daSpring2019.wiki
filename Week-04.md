@@ -15,5 +15,5 @@ Courteney - [Gif 1](https://courteneyartusa.tumblr.com/image/183028489829) [Gif 
 
 Liela - [Gifs](https://artsyfartsyliela.wordpress.com/2019/02/25/first-digital-animations/)
 
-Refatul -[Gif#1](file://C:/Users/refat/Desktop/gif-final-1.gif)
+
 
