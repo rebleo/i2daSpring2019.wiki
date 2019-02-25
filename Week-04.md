@@ -17,4 +17,5 @@ Liela - [Gifs](https://artsyfartsyliela.wordpress.com/2019/02/25/first-digital-a
 
 refatul - [Gif 1](https://webdesignspring2019.files.wordpress.com/2019/02/gif-final-1-1.gif) [Gif 2](https://webdesignspring2019.files.wordpress.com/2019/02/final-2-1.gif) [Gif 3](https://webdesignspring2019.files.wordpress.com/2019/02/final-3-1.gif)
 
+*Ashley Myers - [Loop GIF Project](https://ashleymyersart.wordpress.com/)
 
