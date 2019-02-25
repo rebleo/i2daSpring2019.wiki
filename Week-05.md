@@ -1,6 +1,6 @@
 ##### Tuesday March 5
 * Stop Motion Pitch
-* The 12 Principles Presentation: Squash + Stretch and Anticipation – 
+* The 12 Principles Presentation: Squash + Stretch and Anticipation – Ashley, Karina + Refatul
 * Demo: How to Stop Motion w/ Onion Skinning
 * Intro to Video Editing w/ Adobe Premiere
 
