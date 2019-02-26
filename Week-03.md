@@ -50,3 +50,5 @@ Melisa: ![](https://66.media.tumblr.com/7869a089b5fadd1057170dd46eacb70d/tumblr_
 [final attempt](https://dilmen-animation.tumblr.com/post/182917698176/week-3-ball-animation-final-attempt)
 
 Kristine: ![](https://1.bp.blogspot.com/-SQLBPxVarLA/XGxJmciSoTI/AAAAAAAABNk/lPF9T6DzNhEsmTPFyAB1u18Re3VWsvg8QCLcBGAs/s320/2ball_kristine.gif)
+
+Shuiling [gif bouncing ball] https://media.giphy.com/media/4VSIMSROl6vgQtgbpz/giphy.gif
