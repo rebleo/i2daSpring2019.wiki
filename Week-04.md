@@ -19,3 +19,4 @@ refatul - [Gif 1](https://webdesignspring2019.files.wordpress.com/2019/02/gif-fi
 
 *Ashley Myers - [Loop GIF Project](https://ashleymyersart.wordpress.com/)
 
+* Lennox - [Gif #1](https://media.giphy.com/media/2jI5Wb0OJG2db79BL4/giphy.gif) [Gif #2](https://media.giphy.com/media/cegTv3S4L5RqPCNp4B/giphy.gif) [Gif #3](https://media.giphy.com/media/F0sbA5sVLKcpRO77ti/giphy.gif)
