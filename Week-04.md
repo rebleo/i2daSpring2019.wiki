@@ -21,4 +21,4 @@ refatul - [Gif 1](https://webdesignspring2019.files.wordpress.com/2019/02/gif-fi
 
 * Lennox - [Gif #1](https://media.giphy.com/media/2jI5Wb0OJG2db79BL4/giphy.gif) [Gif #2](https://media.giphy.com/media/cegTv3S4L5RqPCNp4B/giphy.gif) [Gif #3](https://media.giphy.com/media/F0sbA5sVLKcpRO77ti/giphy.gif)
 
-* Ankita - [Gif #1] (https://media.giphy.com/media/WS4imJDhkso64Lln16/giphy.gif) [Gif #2] (https://media.giphy.com/media/1ZtnQqT7uHAXsVINWY/giphy.gif) [Gif #3] (https://media.giphy.com/media/8cANTA6OJDVSOn5bBX/giphy.gif)
+* Ankita - [Gif #1](https://media.giphy.com/media/WS4imJDhkso64Lln16/giphy.gif) [Gif #2](https://media.giphy.com/media/1ZtnQqT7uHAXsVINWY/giphy.gif) [Gif #3](https://media.giphy.com/media/8cANTA6OJDVSOn5bBX/giphy.gif)
