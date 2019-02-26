@@ -23,4 +23,4 @@ refatul - [Gif 1](https://webdesignspring2019.files.wordpress.com/2019/02/gif-fi
 
 * Ankita - [Gif #1](https://media.giphy.com/media/WS4imJDhkso64Lln16/giphy.gif) [Gif #2](https://media.giphy.com/media/1ZtnQqT7uHAXsVINWY/giphy.gif) [Gif #3](https://media.giphy.com/media/8cANTA6OJDVSOn5bBX/giphy.gif)
 
-Angela - ![](https://weloveangela.tumblr.com/post/183067769106/donuts/embed)
+Angela - gif 1 ![]( <div class="tumblr-post" data-href="https://embed.tumblr.com/embed/post/3PiG4XRj4DeXaKJwb8HJAA/183067769106" data-did="4cf6a67fb0a005f6785da73b19810376209e496f"><a href="https://weloveangela.tumblr.com/post/183067769106/donuts">https://weloveangela.tumblr.com/post/183067769106/donuts</a></div>  <script async src="https://assets.tumblr.com/post.js"></script>)
