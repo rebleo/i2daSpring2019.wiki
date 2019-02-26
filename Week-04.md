@@ -43,3 +43,5 @@ Aida - [Gif 1](https://media.giphy.com/media/w61NTOJVVAJSQoHtL9/giphy.gif)
          [Gif 3]( )
 
 Leesang[[Gif 1]](https://media.giphy.com/media/pqDkDzHKKCFnffYtdc/giphy.gif)
+
+Kristine Cleo - [[Gifs]](https://arts193kc.blogspot.com/2019/02/work-cycle.html)
