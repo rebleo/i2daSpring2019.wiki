@@ -11,7 +11,8 @@
 
 Mauricio - [LoopGif#1](https://mauriciogon17.tumblr.com/image/182965525560) [LoopGif#2](https://mauriciogon17.tumblr.com/image/182964008115) [LoopGif#3](https://mauriciogon17.tumblr.com/image/182962981295)
 
-Courteney - [Gif 1](https://courteneyartusa.tumblr.com/image/183028489829) [Gif 2](https://courteneyartusa.tumblr.com/image/183029986864) [Gif 3](https://courteneyartusa.tumblr.com/image/183031427699)
+Courteney - [Gif 1](https://courteneyartusa.tumblr.com/image/183028489829) [Gif 2](https://courteneyartusa.tumblr.com/image/183029986864) [Gif 3]
+(https://courteneyartusa.tumblr.com/image/183031427699)
 
 Liela - [Gifs](https://artsyfartsyliela.wordpress.com/2019/02/25/first-digital-animations/)
 
@@ -46,3 +47,5 @@ Leesang[[Gif 1]](https://media.giphy.com/media/pqDkDzHKKCFnffYtdc/giphy.gif)
         [Gif 2] https://media.giphy.com/media/5e1PWKEDKe7CSYQWEl/giphy.gif
 
 Kristine Cleo - [[Gifs]](https://arts193kc.blogspot.com/2019/02/work-cycle.html)
+
+Karina:[Gif 1] (https://kariestsda1.tumblr.com/image/183075932187)
