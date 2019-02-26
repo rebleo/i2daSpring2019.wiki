@@ -34,6 +34,6 @@ Eddie -  [Gif 1](https://media.giphy.com/media/2yrYAe2YZ5PJ86tZq3/giphy.gif)
          [Gif 2](https://media.giphy.com/media/t6n48XCHucHkgzp6Sm/giphy.gif)
          [Gif 3](https://media.giphy.com/media/wsZ5cjVYOmK1mmjshL/giphy.gif)
 
-Jihee - [Gif 1](https://media.giphy.com/media/7vzoQo5jywuATeB6b2/giphy.gif)
+Jihee - [Gif 1](https://jiheekim93.files.wordpress.com/2019/02/giffff1-1.gif)
 [Gif 2](https://media.giphy.com/media/oFyp45cZcR3pNq1icl/giphy.gif)
 [Gif3](https://media.giphy.com/media/7vzoQo5jywuATeB6b2/giphy.gif)
