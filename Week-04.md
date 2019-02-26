@@ -3,6 +3,11 @@
 * Screening: Intro to Stop Motion
 
 ***
+###### HW:
+* Read: Understanding Comics Chapters 4-6
+* Watch: [The Making of the Nightmare Before Christmas](https://www.youtube.com/watch?v=kLw-Fo8uhis) (24 minutes)
+* Share: Take a screen shot from a moment in the video that struck you. [Post it to the wiki](https://github.com/rebleo/i2daSpring2019/wiki/Week-05#student-work) + write a few sentences telling us why you included that moment.
+Do: In your sketchbook, come up with at least 3 ideas for a stop motion project (Project 2). Think about stories you want to tell as well as objects or materials you would like to work with. Be prepared to talk about your ideas in class next week.
 
 ###### Project 1 - **Links** to Gif Projects:
 #RidaAkram - [3 Seasons Gif Project](https://rida190.blogspot.com/2019/02/3-animated-gifs.html)
