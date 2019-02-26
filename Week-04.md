@@ -48,4 +48,4 @@ Leesang[[Gif 1]](https://media.giphy.com/media/pqDkDzHKKCFnffYtdc/giphy.gif)
 
 Kristine Cleo - [[Gifs]](https://arts193kc.blogspot.com/2019/02/work-cycle.html)
 
-Karina - [Gif1] (https://kariestsda1.tumblr.com/image/183075932187)
+Karina - [Gif1](https://kariestsda1.tumblr.com/image/183075932187)
