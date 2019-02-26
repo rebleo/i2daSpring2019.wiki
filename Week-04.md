@@ -40,7 +40,7 @@ Jihee - [Gif 1](https://jiheekim93.files.wordpress.com/2019/02/giffff1-1.gif)
 
 Aida - [Gif 1](https://media.giphy.com/media/w61NTOJVVAJSQoHtL9/giphy.gif)
          [Gif 2](https://media.giphy.com/media/kPnRaC0gn6Pnx1JsaX/giphy.gif)
-         [Gif 3]( )
+         [Gif 3](https://media.giphy.com/media/45cnPlGLOf4Eo8IMsV/giphy.gif)
 
 Leesang[[Gif 1]](https://media.giphy.com/media/pqDkDzHKKCFnffYtdc/giphy.gif)
         [Gif 2] https://media.giphy.com/media/5e1PWKEDKe7CSYQWEl/giphy.gif
