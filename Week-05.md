@@ -10,8 +10,4 @@ Exercise:
 
 
 ***
-##### Resources:
-###### Assignment:
-  * 
-
 ###### Student Work:
