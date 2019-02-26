@@ -26,3 +26,4 @@ refatul - [Gif 1](https://webdesignspring2019.files.wordpress.com/2019/02/gif-fi
 Angela - gif 1 https://media.giphy.com/media/2dloqMGaG1Nk3URkhJ/giphy.gif
          gif 2 https://media.giphy.com/media/5UA1teeqIeowOMptOP/giphy.gif
          gif 3 https://media.giphy.com/media/RN8d0T2mldMZZXaKCa/giphy.gif
+* Melisa Dilmen [Project 1 GIFS](https://dilmen-animation.tumblr.com/post/183069800521/week-4-project-1-animated-gif-loops-make-3)
