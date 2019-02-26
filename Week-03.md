@@ -51,6 +51,6 @@ Melisa: ![](https://66.media.tumblr.com/7869a089b5fadd1057170dd46eacb70d/tumblr_
 
 Kristine: ![](https://1.bp.blogspot.com/-SQLBPxVarLA/XGxJmciSoTI/AAAAAAAABNk/lPF9T6DzNhEsmTPFyAB1u18Re3VWsvg8QCLcBGAs/s320/2ball_kristine.gif)
 
-Shuiling ![] https://media.giphy.com/media/4VSIMSROl6vgQtgbpz/giphy.gif
+Shuiling![](https://media.giphy.com/media/4VSIMSROl6vgQtgbpz/giphy.gif)
 
 Leesang ![](https://media.giphy.com/media/fdII1bIUatwv80wpV1/giphy.gif)
