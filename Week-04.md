@@ -1,7 +1,8 @@
 ##### Tuesday February 26
 * Project 1 - Loop + Gif Critique
 * Screening: Intro to Stop Motion
-
+***
+##### [12 Principles of Animation Presentation Groups + Schedule](https://docs.google.com/spreadsheets/d/1QfuSirTOCDQaYJGCf9hPs8O04NDY9QvCtUtzIuxFlFw/edit#gid=0)
 ***
 ###### HW:
 * Read: Understanding Comics Chapters 4-6
