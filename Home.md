@@ -19,3 +19,4 @@ Student Blogs:
 * Ankita
 * Leesang
 * Chin Yu
+* Ashley
