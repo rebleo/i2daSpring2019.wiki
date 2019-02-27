@@ -11,5 +11,5 @@ Exercise:
 
 ***
 ###### Making of Nitemare B4 XMas Assignments:
-*
+* Mauricio: [HW-Link](https://mauriciogon17.tumblr.com/post/183083578025/nightmare-before-christmas-video)
 *
