@@ -13,4 +13,4 @@ Exercise:
 ###### Making of Nitemare B4 XMas Assignments:
 * Mauricio: [HW-Link](https://mauriciogon17.tumblr.com/post/183083578025/nightmare-before-christmas-video)
 * Courteney: [the making of Nightmare Before Christmas](https://courteneyartusa.tumblr.com/post/183108346929/there-were-many-things-in-the-video-that-seemed)
-* Rida: [A part that struck me most in the making of The Nightmare Before Christmas](https://rida190.blogspot.com/2019/03/story-boarding-of-nightmare-before.html)
+* Rida: [Storyboarding in the making of The Nightmare Before Christmas](https://rida190.blogspot.com/2019/03/story-boarding-of-nightmare-before.html)
