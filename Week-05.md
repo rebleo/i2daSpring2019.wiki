@@ -16,4 +16,4 @@ Exercise:
 * Rida: [Storyboarding of The Nightmare Before Christmas](https://rida190.blogspot.com/2019/03/story-boarding-of-nightmare-before.html)
 * Melisa: [Making of the Nightmare Before Christmas](https://dilmen-animation.tumblr.com/post/183105163586/week-5-nightmare-before-christmas-stop-motion)
 * Ashley: [The Making of The Nightmare Before Christmas](https://ashleymyersart.wordpress.com/2019/03/04/the-making-of-the-nightmare-before-christmas/)
-* Eddie: [The making of Nightmare Before Christmas](https://eclecticeddie.tumblr.com/post/183222768933/set-design/embed)
+* Eddie: [The Making Of The Nightmare Before Christmas](https://eclecticeddie.tumblr.com/post/183222768933/set-design)
