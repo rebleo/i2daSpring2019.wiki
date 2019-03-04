@@ -15,3 +15,4 @@ Exercise:
 * Courteney: [the making of Nightmare Before Christmas](https://courteneyartusa.tumblr.com/post/183108346929/there-were-many-things-in-the-video-that-seemed)
 * Rida: [Storyboarding of The Nightmare Before Christmas](https://rida190.blogspot.com/2019/03/story-boarding-of-nightmare-before.html)
 * Melisa: [Making of the Nightmare Before Christmas](https://dilmen-animation.tumblr.com/post/183105163586/week-5-nightmare-before-christmas-stop-motion)
+* Ashley: [The Making of The Nightmare Before Christmas](https://ashleymyersart.wordpress.com/2019/03/04/the-making-of-the-nightmare-before-christmas/)
