@@ -25,3 +25,4 @@ Exercise:
 * Jihee: [The Making of the Nightmare Before Christmas](https://jiheekim93.wordpress.com/2019/03/05/the-making-of-the-nightmare-before-christmas/)
 * Leesang: [The Making of The Nightmare Before Christmas](https://superpower2121.wordpress.com/2019/03/05/making-the-nightmare-before-christmas/)
 * Kristine: [The Making of the Nightmare Before Christmas](https://arts193kc.blogspot.com/2019/03/this-moment-stuck-with-me-because-it.html)
+* Karina: [The Making of the Night Before Christmas Response](https://kariestsda1.tumblr.com/post/183244970087/the-thing-that-struck-me-the-most-about-this-scene) 
