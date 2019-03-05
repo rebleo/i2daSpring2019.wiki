@@ -1,16 +1,21 @@
 ##### Tuesday March 5
 * The 12 Principles Presentation: Squash + Stretch and Anticipation – Ashley, Karina + Refatul
 * Discuss HW
-* Stop Motion Pitch
 * Talk: Storyboards
+* Stop Motion Pitch
 * Demo: How to Stop Motion w/ Onion Skinning
-* Intro to Video Editing w/ Adobe Premiere
+* Demo: Intro to Video Editing w/ Adobe Premiere
 * Studio: Making your storyboards
 
 Exercise:
 1) In groups of three, pitch and workshop your stop motion project ideas.
 2) Download the Stop Motion App and start doing tests shoots.
 
+###### HW:
+* **Read**: Understanding Comics Chapters 7-9
+* [Share](https://github.com/rebleo/i2daSpring2019/wiki/Week-06#understanding-comics-response): Post a favorite image of a frame or page from Understanding Comics. Please take your photo into Photoshop and adjust before posting it on the wiki. 
+[Resize it](https://encrypted.google.com/search?hl=en&amp;q=how%20to%20resize%20an%20image%20in%20photoshop"), [clean up the color](https://helpx.adobe.com/photoshop/using/adjusting-color-tone-cs6.html)
+* **Do**: Create a detailed Storyboard for your stop motion project. It **must be physical** – at least **10 frames** and drawn or collaged on cards **5 x 7 inches or larger**. Think about your characters actions as well as how you will set up your shots. If you can come up with a stop motion rig + start animating your project. Be prepared with materials to animate or video footage to edit next class.
 
 ***
 ###### Making of Nitemare B4 XMas Assignments:
