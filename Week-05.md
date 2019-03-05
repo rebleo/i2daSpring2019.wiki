@@ -15,7 +15,8 @@ Exercise:
 * **Read**: Understanding Comics Chapters 7-9
 * [Share](https://github.com/rebleo/i2daSpring2019/wiki/Week-06#understanding-comics-response): Post a favorite image of a frame or page from Understanding Comics. Please take your photo into Photoshop and adjust before posting it on the wiki. 
 [Resize it](https://encrypted.google.com/search?hl=en&amp;q=how%20to%20resize%20an%20image%20in%20photoshop"), [clean up the color](https://helpx.adobe.com/photoshop/using/adjusting-color-tone-cs6.html)
-* **Do**: Create a detailed Storyboard for your stop motion project. It **must be physical** – at least **10 frames** and drawn or collaged on cards **5 x 7 inches or larger**. Think about your characters actions as well as how you will set up your shots. If you can come up with a stop motion rig + start animating your project. Be prepared with materials to animate or video footage to edit next class.
+* **Do**: Create a detailed Storyboard for your stop motion project. It **must be physical** – at least **10 frames** and drawn or collaged on cards **5 x 7 inches or larger**. Think about your characters actions as well as how you will set up your shots. 
+* If you can come up with a stop motion rig + start animating your project. Be prepared with materials to animate or video footage to edit next class.
 
 ***
 ###### Making of Nitemare B4 XMas Assignments:
