@@ -1,6 +1,7 @@
 ##### Tuesday February 26
 * Project 1 - Loop + Gif Critique
 * Screening: Intro to Stop Motion
+* [Class notes](https://github.com/rebleo/i2daSpring2019/blob/master/week04.pdf)
 ***
 ##### [12 Principles of Animation Presentation Groups + Schedule](https://docs.google.com/spreadsheets/d/1QfuSirTOCDQaYJGCf9hPs8O04NDY9QvCtUtzIuxFlFw/edit#gid=0)
 ***
