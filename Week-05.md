@@ -21,3 +21,4 @@ Exercise:
 * Ashley: [The Making of The Nightmare Before Christmas](https://ashleymyersart.wordpress.com/2019/03/04/the-making-of-the-nightmare-before-christmas/)
 * Eddie: [The Making Of The Nightmare Before Christmas](https://eclecticeddie.tumblr.com/post/183222768933/set-design)
 * Lennox: [“Making of Nitemare B4 XMas”](https://lennoxs-intro-to-animation.tumblr.com/post/183227253250/i-could-not-really-decide-on-one-picture-to-settle)
+* Ankita: [The Making of the Night Before Christmas](https://wordpress.com/block-editor/post/ankitarashid.wordpress.com/27)
