@@ -4,6 +4,8 @@
 * Stop Motion Storyboards Discussion
 * Stop Motion Studio
 
+##### Resources:
+* [Making a Stop Motion w/ Premiere](https://www.youtube.com/watch?v=GYBxRMBzG-o)
 
 ###### Understanding Comics Response:
 * 
