@@ -2,8 +2,10 @@
 * The 12 Principles Presentation: Squash + Stretch and Anticipation – Ashley, Karina + Refatul
 * Discuss HW
 * Stop Motion Pitch
+* Talk: Storyboards
 * Demo: How to Stop Motion w/ Onion Skinning
 * Intro to Video Editing w/ Adobe Premiere
+* Studio: Making your storyboards
 
 Exercise:
 1) In groups of three, pitch and workshop your stop motion project ideas.
