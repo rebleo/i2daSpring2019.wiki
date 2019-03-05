@@ -26,5 +26,5 @@ Exercise:
 * Leesang: [The Making of The Nightmare Before Christmas](https://superpower2121.wordpress.com/2019/03/05/making-the-nightmare-before-christmas/)
 * Kristine: [The Making of the Nightmare Before Christmas](https://arts193kc.blogspot.com/2019/03/this-moment-stuck-with-me-because-it.html)
 * Karina: [The Making of the Night Before Christmas Response](https://kariestsda1.tumblr.com/post/183244970087/the-thing-that-struck-me-the-most-about-this-scene) 
-* Angela: [The Making of the Nightmare Before Christmas ](https://weloveangela.tumblr.com/post/183245159536)
-*Aida: [Comments about The Making of The Nightmare Before Christmas] (https://d2317183295.tumblr.com/post/183245743359/this-part-of-the-video-peaked-my-interest-because)
+* Angela: [The Making of the Nightmare Before Christmas](https://weloveangela.tumblr.com/post/183245159536)
+* Aida: [Comments about The Making of The Nightmare Before Christmas] (https://d2317183295.tumblr.com/post/183245743359/this-part-of-the-video-peaked-my-interest-because)
