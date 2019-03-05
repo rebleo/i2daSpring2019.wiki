@@ -4,7 +4,4 @@
 
 ***
 
-###### Assignment:
-  * 
-
-###### Student Work:
+###### Stop Motion Projects:
