@@ -3,10 +3,9 @@
 
 ###### In Class:
 
-
 ***
-##### Resources:
-###### Assignment:
-  * 
 
-###### Student Work:
+
+
+####### Understanding Comics Response:
+* 
