@@ -7,5 +7,5 @@
 
 
 
-####### Understanding Comics Response:
+###### Understanding Comics Response:
 * 
