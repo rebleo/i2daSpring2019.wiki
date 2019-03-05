@@ -23,3 +23,5 @@ Exercise:
 * Lennox: [“Making of Nitemare B4 XMas”](https://lennoxs-intro-to-animation.tumblr.com/post/183227253250/i-could-not-really-decide-on-one-picture-to-settle)
 * Ankita: [The Making of the Night Before Christmas](https://wordpress.com/block-editor/post/ankitarashid.wordpress.com/27)
 * Jihee: [The Making of the Nightmare Before Christmas](https://jiheekim93.wordpress.com/2019/03/05/the-making-of-the-nightmare-before-christmas/)
+
+* Leasing: [The Making of the Nightmare Before Christmas](* Jihee: [The Making of the Nightmare Before Christmas](https://jiheekim93.wordpress.com/2019/03/05/the-making-of-the-nightmare-before-christmas/))
