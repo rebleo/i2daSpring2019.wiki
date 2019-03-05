@@ -11,6 +11,9 @@ Exercise:
 1) In groups of three, pitch and workshop your stop motion project ideas.
 2) Download the Stop Motion App and start doing tests shoots.
 
+###### Resources:
+[Class Notes](https://github.com/rebleo/i2daSpring2019/blob/master/week05.pdf)
+
 ###### HW:
 * **Read**: Understanding Comics Chapters 7-9
 * [Share](https://github.com/rebleo/i2daSpring2019/wiki/Week-06#understanding-comics-response): Post a favorite image of a frame or page from Understanding Comics. Please take your photo into Photoshop and adjust before posting it on the wiki. 
