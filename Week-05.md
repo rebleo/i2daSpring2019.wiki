@@ -3,9 +3,8 @@
 * Discuss HW
 * Talk: Storyboards
 * Stop Motion Pitch
-* Demo: How to Stop Motion w/ Onion Skinning
-* Demo: Intro to Video Editing w/ Adobe Premiere
-* Studio: Making your storyboards
+* Demo: How to Stop Motion w/ Onion Skinning + Intro to Video Editing w/ Adobe Premiere
+* Studio: Making storyboards + testing premiere + stop motion app 
 
 Exercise:
 1) In groups of three, pitch and workshop your stop motion project ideas.
