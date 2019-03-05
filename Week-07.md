@@ -1,11 +1,8 @@
 ##### Tuesday March 19
-
-
-###### In Class:
-
+* Project 2 - Stop Motion Critique
 
 ***
-##### Resources:
+
 ###### Assignment:
   * 
 
