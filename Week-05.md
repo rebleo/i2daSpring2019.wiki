@@ -1,5 +1,5 @@
 ##### Tuesday March 5
-* The 12 Principles Presentation: Squash + Stretch and Anticipation – Ashley, Karina + Refatul
+* The 12 Principles Presentation: [Squash + Stretch and Anticipation – Ashley, Karina + Refatul](https://github.com/rebleo/i2daSpring2019/blob/master/week05/12Principles-1-2.pdf)
 * Discuss HW
 * Talk: Storyboards
 * Stop Motion Pitch
