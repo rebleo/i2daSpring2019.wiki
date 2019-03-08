@@ -8,4 +8,4 @@
 * [Making a Stop Motion w/ Premiere](https://www.youtube.com/watch?v=GYBxRMBzG-o)
 
 ###### Understanding Comics Response:
-* 
+* Mauricio [Understanding Comics](https://mauriciogon17.tumblr.com/post/183253418425/understanding-comics)
