@@ -10,3 +10,4 @@
 ###### Understanding Comics Response:
 * Mauricio [Understanding Comics](https://mauriciogon17.tumblr.com/post/183253418425/understanding-comics)
 * Rida [understanding comics](https://rida190.blogspot.com/2019/03/understanding-comics.html)
+* Melisa [Understanding Comics](https://dilmen-animation.tumblr.com/post/183316010311/share-post-a-favorite-image-of-a-frame-or-page)
