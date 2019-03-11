@@ -1,12 +1,7 @@
 ##### Tuesday April 9
-
-
-###### In Class:
-
+* 12 Principles Presentation 11 + 12: Solid Drawing and Appeal - Melisa, Kristine, Jordany
 
 ***
-##### Resources:
-###### Assignment:
-  * 
+
 
 ###### Student Work:
