@@ -1,22 +1,19 @@
 Welcome to the i2daSpring2019 wiki!
-Student Blogs:
-
 * Rida
-* Kristine Cleo
+* Kristine
 * Courteney
 * Aida
 * Melisa
 * Shuiling
 * Mauricio
 * Liela
-* Nabeela
 * Lennox
 * Refatul
 * Jordany
 * Jihee
 * Eddie
-* Karina Estefania
+* Karina
 * Ankita
-* Leesang
-* Chin Yu
+* Lee
+* Anglea
 * Ashley
