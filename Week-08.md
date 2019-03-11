@@ -1,8 +1,6 @@
 ##### Tuesday March 26
-
-
-###### In Class:
-
+* 12 Principles: 7 Arcs and 8. Secondary Action	- Shuling, Ankita, Courteney + Rida
+* Intro to Motion Graphics
 
 ***
 ##### Resources:
