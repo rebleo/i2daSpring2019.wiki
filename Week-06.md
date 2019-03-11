@@ -5,7 +5,7 @@
 * Stop Motion Studio
 
 ###### Resources:
-* [Updated 12 Principles Schedule](https://docs.google.com/spreadsheets/d/1QfuSirTOCDQaYJGCf9hPs8O04NDY9QvCtUtzIuxFlFw/edit#gid=0)
+* [Corrected 12 Principles Presentation Schedule](https://docs.google.com/spreadsheets/d/1QfuSirTOCDQaYJGCf9hPs8O04NDY9QvCtUtzIuxFlFw/edit#gid=0)
 * [Making a Stop Motion w/ Premiere](https://www.youtube.com/watch?v=GYBxRMBzG-o)
 
 ###### Understanding Comics Response:
