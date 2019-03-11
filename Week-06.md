@@ -12,3 +12,4 @@
 * Rida [understanding comics](https://rida190.blogspot.com/2019/03/understanding-comics.html)
 * Melisa [Understanding Comics](https://dilmen-animation.tumblr.com/post/183316010311/share-post-a-favorite-image-of-a-frame-or-page)
 * Jordany [Understanding Comics](https://jiturbide.tumblr.com/post/183370838974/these-are-some-of-my-favorite-pages-from)
+* Lennox [Understanding Comics](https://lennoxs-intro-to-animation.tumblr.com/post/183377378945/i-choose-these-two-panels-from-understanding)
