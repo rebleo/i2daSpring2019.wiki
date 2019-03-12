@@ -22,3 +22,4 @@
 * Jihee [Understanding Comics](https://jiheekim93.wordpress.com/2019/03/12/understanding-comics/)
 * Lee [Understanding Comics](https://superpower2121.wordpress.com/2019/03/12/understanding-comics/)
 * Ankita [Understanding Comics](https://ankitarashid.wordpress.com/2019/03/12/understanding-comics/)
+* Angela [Understanding Comics](https://weloveangela.tumblr.com/post/183405806461)
