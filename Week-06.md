@@ -8,6 +8,9 @@
 * [Updated 12 Principles Presentation Schedule](https://docs.google.com/spreadsheets/d/1QfuSirTOCDQaYJGCf9hPs8O04NDY9QvCtUtzIuxFlFw/edit#gid=0)
 * [Making a Stop Motion w/ Premiere](https://www.youtube.com/watch?v=GYBxRMBzG-o)
 
+###### Home Work:
+Our second critique is next week. Finish your stop motion animation - add sound and/or music and export it as an HD video at 1920 x 1080. If it's under 500mb - upload it to Vimeo + post a link [here](https://github.com/rebleo/i2daSpring2019/wiki/Week-07#stop-motion-projects). If it's too large to upload bring the file with you with you on an external USB drive. Be prepared for critique next week. 
+
 ###### Understanding Comics Response:
 * Mauricio [Understanding Comics](https://mauriciogon17.tumblr.com/post/183253418425/understanding-comics)
 * Rida [understanding comics](https://rida190.blogspot.com/2019/03/understanding-comics.html)
