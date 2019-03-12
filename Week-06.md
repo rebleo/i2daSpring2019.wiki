@@ -1,6 +1,6 @@
 ###### Tuesday March 12
 * Understanding Comics Discussion
-* 12 Principles: Staging and Straight Ahead and Pose to Pose - Lee, Mauricio, Angela
+* 12 Principles: [Staging and Straight Ahead and Pose to Pose - Lee, Mauricio, Angela](https://github.com/rebleo/i2daSpring2019/blob/master/week06/stagingP2P.pdf)
 * Stop Motion Storyboards Discussion
 * Stop Motion Studio
 
