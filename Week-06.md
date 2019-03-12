@@ -16,3 +16,4 @@
 * Lennox [Understanding Comics](https://lennoxs-intro-to-animation.tumblr.com/post/183377378945/i-choose-these-two-panels-from-understanding)
 * Ashley [Understanding Comics](https://ashleymyersart.wordpress.com/2019/03/12/understanding-comics/)
 * Kristine Cleo [Understanding Comics](https://arts193kc.blogspot.com/2019/03/my-favorite-panels-from-understanding.html)
+* Aida [Understanding Comics Screenshot](https://d2317183295.tumblr.com/post/183394356249/this-particular-part-of-the-comic-is-cool-because)
