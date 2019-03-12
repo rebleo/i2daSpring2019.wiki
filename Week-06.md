@@ -17,3 +17,4 @@
 * Ashley [Understanding Comics](https://ashleymyersart.wordpress.com/2019/03/12/understanding-comics/)
 * Kristine Cleo [Understanding Comics](https://arts193kc.blogspot.com/2019/03/my-favorite-panels-from-understanding.html)
 * Aida [Understanding Comics Screenshot](https://d2317183295.tumblr.com/post/183394356249/this-particular-part-of-the-comic-is-cool-because)
+* refatul [Understanding comics](https://webdesignspring2019.files.wordpress.com/2019/03/screen-shot-2019-03-12-at-12.00.23-am.png)
