@@ -19,3 +19,4 @@
 * Aida [Understanding Comics Screenshot](https://d2317183295.tumblr.com/post/183394356249/this-particular-part-of-the-comic-is-cool-because)
 * refatul [Understanding comics](https://webdesignspring2019.files.wordpress.com/2019/03/screen-shot-2019-03-12-at-12.00.23-am.png)
 * Eddie [Understanding Comics](https://eclecticeddie.tumblr.com/post/183398195163/favorite-panel-from-understanding-comics)
+* Jihee [Understanding Comics](https://jiheekim93.wordpress.com/2019/03/12/understanding-comics/)
