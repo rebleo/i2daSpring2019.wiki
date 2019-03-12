@@ -23,3 +23,4 @@
 * Lee [Understanding Comics](https://superpower2121.wordpress.com/2019/03/12/understanding-comics/)
 * Ankita [Understanding Comics](https://ankitarashid.wordpress.com/2019/03/12/understanding-comics/)
 * Angela [Understanding Comics](https://weloveangela.tumblr.com/post/183405806461)
+* Courteney - [Understanding Comics](https://courteneyartusa.tumblr.com/post/183277480089/understanding-comics-use-of-black-and-negative)
