@@ -6,4 +6,4 @@
 ***
 
 ###### Stop Motion Projects:
-* Rida [stop motion project] (https://vimeo.com/324754169)
+* Rida [stop motion project](https://vimeo.com/324754169)
