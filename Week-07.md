@@ -9,5 +9,5 @@
 * Rida [stop motion project](https://vimeo.com/324754169)
 * Liela [Stop motion - Hopeless love](https://youtu.be/6x0XP7Bmsxk)
 * Lennox [Stop Motion Project](https://vimeo.com/325053995)
-* Aida - On USB
+* Aida [Stop Motion Project](https://vimeo.com/325085258)
 * Ashley [Stop Motion Project](https://vimeo.com/325076772)
