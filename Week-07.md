@@ -11,3 +11,4 @@
 * Lennox [Stop Motion Project](https://vimeo.com/325053995)
 * Aida [Stop Motion Project](https://vimeo.com/325085258)
 * Ashley [Stop Motion Project](https://vimeo.com/325076772)
+* Mauricio [Stop Motion Project](https://vimeo.com/324172130)
