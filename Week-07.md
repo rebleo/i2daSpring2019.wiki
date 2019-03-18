@@ -8,3 +8,4 @@
 ###### Stop Motion Projects:
 * Rida [stop motion project](https://vimeo.com/324754169)
 * Liela [Stop motion - Hopeless love](https://youtu.be/6x0XP7Bmsxk)
+* Lennox [Stop Motion Project](https://vimeo.com/325053995)
