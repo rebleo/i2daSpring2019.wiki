@@ -4,7 +4,6 @@ Welcome to the i2daSpring2019 wiki!
 * Courteney
 * Aida
 * Melisa
-* Shuiling
 * Mauricio
 * Liela
 * Lennox
