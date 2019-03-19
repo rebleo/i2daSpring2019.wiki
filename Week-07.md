@@ -2,7 +2,8 @@
 * Project 2 Due - Stop Motion Critique
 * 12 Principles 5 + 6: Follow Through + Overlapping Action and Slow in + Slow Out - Lennox, Aida, Eddie
 * Screening: Shapes in Motion
-
+***
+theClass = ["Rida", "Kristine", "Courteney", "Aida", "Melisa", "Shuiling", "Mauricio", "Liela", "Nabeela", "Lennox", "Refatul", "Jordany", "Jihee", "Eddie", "Ashley", "Karina", "Ankita", "Lee", "Angela"]
 ***
 
 ###### Stop Motion Projects:
