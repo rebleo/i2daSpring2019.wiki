@@ -16,3 +16,4 @@
 * Melisa - (it's on my flash drive!)
 * Refatul-(on my flash drive)
 * Jihee-(on my flash drive)
+* Kristine Cleo [Stop Motion Project](https://vimeo.com/325138803)
