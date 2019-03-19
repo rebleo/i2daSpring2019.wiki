@@ -20,3 +20,4 @@
 * Courteney [Stop Motion Project](https://vimeo.com/325194694)
 * Jordany [Stop Motion Project](https://vimeo.com/325209172)
 * Angela [Stop Motion Project](https://youtu.be/NHNf49fgITU)
+* Lee [Stop Motion Project](https://vimeo.com/325226394)
