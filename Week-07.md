@@ -13,4 +13,4 @@
 * Ashley [Stop Motion Project](https://vimeo.com/325076772)
 * Mauricio [Stop Motion Project](https://vimeo.com/324172130)
 * Melisa - (it's on my flash drive!)
-* Refatul-(on my flash drive!)
+* Refatul-(on my flash drive)
