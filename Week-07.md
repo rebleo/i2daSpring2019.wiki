@@ -22,3 +22,4 @@
 * Angela [Stop Motion Project](https://vimeo.com/325258846)
 * Lee [Stop Motion Project](https://vimeo.com/325226394)
 * Ankita [Stop Motion Project](https://vimeo.com/325235908)
+* Karina [Stop Motion Project] (https://vimeo.com/325257075)
