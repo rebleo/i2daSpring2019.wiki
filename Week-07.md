@@ -10,7 +10,7 @@
 * Liela [Stop motion](https://youtu.be/6x0XP7Bmsxk)
 * Lennox [Stop Motion Project](https://vimeo.com/325053995)
 * Aida [Stop Motion Project](https://vimeo.com/325085258)
-* Ashley [Stop Motion Project](https://vimeo.com/325076772)
+* Ashley [Stop Motion Project](https://vimeo.com/325243814)
 * Mauricio [Stop Motion Project](https://vimeo.com/324172130)
 * Eddie [Stop Motion Project](https://vimeo.com/325134490)
 * Melisa - (it's on my flash drive!)
