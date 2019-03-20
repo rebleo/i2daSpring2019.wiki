@@ -4,8 +4,5 @@
 * Intro to After Effects
 
 ***
-##### Resources:
-###### Assignment:
-  * 
 
-###### Response:
+###### Hedgehog in the Fog Response:
