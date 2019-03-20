@@ -5,8 +5,8 @@
 ***
 #### Assignment:
 * Read: Motion Graphics Intro + Chapter 1 
-* Watch: [The Little Island](https://www.youtube.com/watch?v=NXiC5PkT3Oo)- Richard Williams, 1958
-Share: A screenshot YOU MADE from your favorite scene and a few sentences why. The idea is to look at the film as individual frames, so capture one like you would with a camera in life. [Post a link to it on next week's wiki](https://github.com/rebleo/i2daSpring2019/wiki/Week-08#little-island-response).
+* Watch: [tbd wednesday 3/20](https://www.youtube.com/watch?v=NXiC5PkT3Oo)
+* Share: A screenshot YOU MADE from your favorite scene and a few sentences why. [Post a link to it on next week's wiki](https://github.com/rebleo/i2daSpring2019/wiki/Week-08#response).
 ***
 theClass = ["Rida", "Kristine", "Courteney", "Aida", "Melisa", "Mauricio", "Liela", "Lennox", "Refatul", "Jordany", "Jihee", "Eddie", "Ashley", "Karina", "Ankita", "Lee", "Angela"]
 ***
