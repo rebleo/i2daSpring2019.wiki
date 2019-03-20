@@ -5,8 +5,10 @@
 ***
 #### Assignment:
 * Read: Motion Graphics Intro + Chapter 1 
-* Watch: [Hedgehog in the Fog](https://www.youtube.com/watch?v=ZvfX5XojACw) - Yuri Norstein, 1975 (approx 10 min)
-* Share: A screenshot YOU MADE from your favorite scene and a few sentences why. [Post a link to it on next week's wiki](https://github.com/rebleo/i2daSpring2019/wiki/Week-08#hedgehog-in-the-fog-response).
+* Watch: (both are in Russian w/ english subtitles)
+  * [Story of One Crime](https://www.youtube.com/watch?v=1WH9-0YhsyM) - Fyodor Khitruck, 1962 (20 min)
+  * [Hedgehog in the Fog](https://www.youtube.com/watch?v=ZvfX5XojACw) - Yuri Norstein, 1975 (10 min)
+* Share: A screenshot YOU MADE from your favorite scene from the two animated films and a few sentences why for each. [Post a link to it on next week's wiki](https://github.com/rebleo/i2daSpring2019/wiki/Week-08#hedgehog-in-the-fog-response).
 ***
 theClass = ["Rida", "Kristine", "Courteney", "Aida", "Melisa", "Mauricio", "Liela", "Lennox", "Refatul", "Jordany", "Jihee", "Eddie", "Ashley", "Karina", "Ankita", "Lee", "Angela"]
 ***
