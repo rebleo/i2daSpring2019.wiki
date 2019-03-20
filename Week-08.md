@@ -5,4 +5,4 @@
 
 ***
 
-###### Hedgehog in the Fog Response:
+###### Soviet Animation Response:
