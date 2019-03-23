@@ -8,3 +8,4 @@
 ###### Soviet Animation Response:
 
 * Rida [soviet animation responses](https://rida190.blogspot.com/2019/03/story-of-one-crime-hedgehog-in-fog.html)
+* Courteney [Video Responses](https://courteneyartusa.tumblr.com/post/183649250039/story-of-one-crime-hedgehog-in-the-fog)
