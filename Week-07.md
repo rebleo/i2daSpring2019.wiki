@@ -23,7 +23,7 @@ theClass = ["Rida", "Kristine", "Courteney", "Aida", "Melisa", "Mauricio", "Liel
 * Melisa - [UPDATED: Stop Motion Vimeo Link](https://vimeo.com/325484511)
 * Refatul-(on my flash drive)
 * Jihee-(on my flash drive)
-* Kristine [Stop Motion Project](https://vimeo.com/325138803)
+* Kristine [Stop Motion Project](https://vimeo.com/325138803) [UPDATED: Stop Motion Project](https://vimeo.com/326118762)
 * Courteney [Stop Motion Project](https://vimeo.com/325194694)
 * Jordany [Stop Motion Project](https://vimeo.com/325209172)
 * Angela [Stop Motion Project](https://vimeo.com/325258846)
