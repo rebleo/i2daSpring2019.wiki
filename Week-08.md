@@ -1,7 +1,9 @@
 ##### Tuesday March 26
+* Discuss HW
 * 12 Principles: 7 Arcs and 8. Secondary Action	- Ankita, Courteney + Rida
 * Screening: Motion Graphics
 * Intro to After Effects
+* AE Studio
 
 ***
 
