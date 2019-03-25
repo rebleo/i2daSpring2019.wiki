@@ -1,6 +1,6 @@
 ##### Tuesday March 19
 * Project 2 Due - Stop Motion Critique
-* 12 Principles 5 + 6: Follow Through + Overlapping Action and Slow in + Slow Out - Lennox, Aida, Eddie
+* 12 Principles [5 + 6: Follow Through + Overlapping Action and Slow in + Slow Out - Lennox, Aida, Eddie](https://github.com/rebleo/i2daSpring2019/blob/master/week07/5-6_Principles.pdf)
 * Screening: Shapes in Motion
 ***
 #### Assignment:
