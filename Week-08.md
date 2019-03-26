@@ -3,7 +3,20 @@
 * 12 Principles: 7 Arcs and 8. Secondary Action	- Ankita, Courteney + Rida
 * Screening: Motion Graphics
 * Intro to After Effects
-* AE Studio
+
+#### Exercise:
+* Create a Character Using Layers in PS
+* Import as a composition in AE
+* Begin Animating Your Character
+
+#### Resources:
+* [AE Keyboard Shortcuts](http://oldobjectsnewideas.com/ida/AE_keyboard.jpg)
+* [Getting Started w/ Terry White](https://www.youtube.com/watch?v=8LtY7qWWyAY)
+
+#### Homework:
+* Read: Motion Graphics Chapter 2, 3 + 4
+* Watch + Do: [After Effects Bouncing Ball Tutorial](https://www.idearefinery.net/tutorials/introduction-after-effects-part-2-the-ae-interface-3/) Chapters 1, 2 + 3
+* [Share](https://github.com/rebleo/i2daSprin2019/wiki/Week-09#assignment): Create a blog post with an image of either your Photoshop/AE Character or a moment from what you made during the tutorial with a few sentences about your process getting started with After Effects this week. Post a link to the class wiki.
 
 ***
 
@@ -26,4 +39,3 @@
 * Ankita [Week 8 Response](https://ankitarashid.wordpress.com/2019/03/26/week-8/)
 * Angela [response ](https://weloveangela.tumblr.com/post/183725050841)
 * Karina [Responses](https://kariestsda1.tumblr.com/post/183725188062/story-of-one-crime-this-scene-is-my-favorite)
-* Kristine [My Favorite Scenes](https://arts193kc.blogspot.com/2019/03/my-favorite-moments-in-story-of-one.html)
