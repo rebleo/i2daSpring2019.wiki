@@ -14,7 +14,7 @@
 * [Getting Started w/ Terry White](https://www.youtube.com/watch?v=8LtY7qWWyAY)
 * [Shape Layers](https://www.youtube.com/watch?v=jEwJYxtBbTw)
 * [Animating w/ Shape Layers](https://www.idearefinery.net/tutorials/animating-with-shape-layers-in-after-effects/)
-
+* [Class Notes](https://github.com/rebleo/i2daSpring2019/blob/master/week08.pdf)
 #### Homework:
 * Read: Motion Graphics Chapter 2, 3 + 4
 * Watch + Do: [After Effects Bouncing Ball Tutorial](https://www.idearefinery.net/tutorials/introduction-after-effects-part-2-the-ae-interface-3/) Chapters 1, 2 + 3
