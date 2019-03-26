@@ -13,9 +13,8 @@
 * Courteney [Video Responses](https://courteneyartusa.tumblr.com/post/183649250039/story-of-one-crime-hedgehog-in-the-fog)
 * Mauricio [Soviet Animation Response](https://mauriciogon17.tumblr.com/post/183594111045/hedgehog-in-the-fog)
 * Melisa [Video Response](https://dilmen-animation.tumblr.com/post/183660199676/share-a-screenshot-you-made-from-your-favorite)
-* refatul [responses](https://rasel00.tumblr.com/post/183709932164/1i-like-this-part-it-was-pretty-funny-to-me-i)
+* Refatul [responses](https://rasel00.tumblr.com/post/183709932164/1i-like-this-part-it-was-pretty-funny-to-me-i)
 * Ashley [Soviet Animation Response](https://ashleymyersart.wordpress.com/2019/03/26/story-of-one-crime-and-hedgehog-in-the-fog/)
 * Aida [Responses](https://d2317183295.tumblr.com/post/183711546394/i-thought-these-scenes-were-cool-because-i-like)
-
-Liela- [Response](https://artsyfartsyliela.wordpress.com/2019/03/26/animation-videos-week7/)
+* Liela- [Response](https://artsyfartsyliela.wordpress.com/2019/03/26/animation-videos-week7/)
 * Jordany [Video Response](https://jiturbide.tumblr.com/post/183714318284/animation-video-response)
