@@ -22,3 +22,4 @@
 * Lennox [Soviet Animation Response](https://lennoxs-intro-to-animation.tumblr.com/post/183715368970/the-moment-that-first-grabbed-in-the-hedgehog-in)
 * Lee [Video Response](https://wordpress.com/post/superpower2121.wordpress.com/73)
 * Jihee [Soviet Animation Response](https://jiheekim93.wordpress.com/2019/03/26/soviet-animation-response/)
+* Eddie [Soviet Animation Response](https://eclecticeddie.tumblr.com/post/183723191653/story-of-one-crime-i-enjoyed-the-subtle-humor-in)
