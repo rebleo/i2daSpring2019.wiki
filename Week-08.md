@@ -20,3 +20,4 @@
 * Liela- [Response](https://artsyfartsyliela.wordpress.com/2019/03/26/animation-videos-week7/)
 * Jordany [Video Response](https://jiturbide.tumblr.com/post/183714318284/animation-video-response)
 * Lennox [Soviet Animation Response](https://lennoxs-intro-to-animation.tumblr.com/post/183715368970/the-moment-that-first-grabbed-in-the-hedgehog-in)
+* Lee [Video Response](https://wordpress.com/post/superpower2121.wordpress.com/73)
