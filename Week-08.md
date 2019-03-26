@@ -19,3 +19,4 @@
 * Aida [Responses](https://d2317183295.tumblr.com/post/183711546394/i-thought-these-scenes-were-cool-because-i-like)
 * Liela- [Response](https://artsyfartsyliela.wordpress.com/2019/03/26/animation-videos-week7/)
 * Jordany [Video Response](https://jiturbide.tumblr.com/post/183714318284/animation-video-response)
+* Lennox [Soviet Animation Response](https://lennoxs-intro-to-animation.tumblr.com/post/183715368970/the-moment-that-first-grabbed-in-the-hedgehog-in)
