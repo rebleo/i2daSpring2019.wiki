@@ -9,6 +9,8 @@
 
 ###### Soviet Animation Response:
 
+[12 Principles: 7 Arcs and 8. Secondary Action	- Ankita, Courteney + Rida]
+(https://docs.google.com/presentation/d/1C6dEfkR8lgzzDeXVcE7KbpeRY2wtM-91uc4V7dh8vyc/edit?usp=sharing)
 * Rida [soviet animation responses](https://rida190.blogspot.com/2019/03/story-of-one-crime-hedgehog-in-fog.html)
 * Courteney [Video Responses](https://courteneyartusa.tumblr.com/post/183649250039/story-of-one-crime-hedgehog-in-the-fog)
 * Mauricio [Soviet Animation Response](https://mauriciogon17.tumblr.com/post/183594111045/hedgehog-in-the-fog)
