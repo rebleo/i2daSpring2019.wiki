@@ -12,6 +12,8 @@
 #### Resources:
 * [AE Keyboard Shortcuts](http://oldobjectsnewideas.com/ida/AE_keyboard.jpg)
 * [Getting Started w/ Terry White](https://www.youtube.com/watch?v=8LtY7qWWyAY)
+* [Shape Layers](https://www.youtube.com/watch?v=jEwJYxtBbTw)
+* [Animating w/ Shape Layers](https://www.idearefinery.net/tutorials/animating-with-shape-layers-in-after-effects/)
 
 #### Homework:
 * Read: Motion Graphics Chapter 2, 3 + 4
