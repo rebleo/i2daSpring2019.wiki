@@ -24,3 +24,4 @@
 * Jihee [Soviet Animation Response](https://jiheekim93.wordpress.com/2019/03/26/soviet-animation-response/)
 * Eddie [Soviet Animation Response](https://eclecticeddie.tumblr.com/post/183723191653/story-of-one-crime-i-enjoyed-the-subtle-humor-in)
 * Ankita [Week 8 Response](https://ankitarashid.wordpress.com/2019/03/26/week-8/)
+* Angela [response ](https://weloveangela.tumblr.com/post/183725050841)
