@@ -18,7 +18,7 @@
 #### Homework:
 * Read: Motion Graphics Chapter 2, 3 + 4
 * Watch + Do: [After Effects Bouncing Ball Tutorial](https://www.idearefinery.net/tutorials/introduction-after-effects-part-2-the-ae-interface-3/) Chapters 1, 2 + 3
-* [Share](https://github.com/rebleo/i2daSpring2019/wiki/Week-09#character-animation): Export your character animation at 1920 x 1080 moving image file. Upload it to vimeo and post a link [here](https://github.com/rebleo/i2daSpring2019/wiki/Week-09#character-animation).
+* [Share](https://github.com/rebleo/i2daSpring2019/wiki/Week-09#character-animation): Export your character animation / bouncing ball at 1920 x 1080 moving image file. Upload it to vimeo and post a link [here](https://github.com/rebleo/i2daSpring2019/wiki/Week-09#character-animation).
 
 ***
 
