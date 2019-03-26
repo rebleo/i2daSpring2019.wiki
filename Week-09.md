@@ -7,7 +7,5 @@
 
 ***
 ##### Resources:
-###### Assignment:
-  * 
 
 ###### Character Animation:
