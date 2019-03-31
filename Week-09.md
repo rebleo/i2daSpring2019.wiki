@@ -17,3 +17,4 @@
 * [How to Mask Behind Objects](https://www.youtube.com/watch?v=AzqUbzmBK4w)
 
 ###### Character Animation:
+Courteney [Bouncing Guy](https://vimeo.com/327604220)
