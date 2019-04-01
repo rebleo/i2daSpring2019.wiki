@@ -20,3 +20,4 @@
 * Courteney [Bouncing Guy](https://vimeo.com/327604220)
 * Aida [Bouncing Witch](https://vimeo.com/327625850)
 * Rida [Bouncing Character](https://drive.google.com/file/d/1EXZ35m4wVZOUIExkNiAfuZH9uhfgr4ND/view?usp=sharing)
+* Mauricio [Bouncing Ball Character](https://vimeo.com/327614388) 
