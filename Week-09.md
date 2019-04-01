@@ -18,3 +18,4 @@
 
 ###### Character Animation:
 Courteney [Bouncing Guy](https://vimeo.com/327604220)
+* Aida [Bouncing witch](https://vimeo.com/327625850)
