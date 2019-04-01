@@ -17,5 +17,6 @@
 * [How to Mask Behind Objects](https://www.youtube.com/watch?v=AzqUbzmBK4w)
 
 ###### Character Animation:
-Courteney [Bouncing Guy](https://vimeo.com/327604220)
+* Courteney [Bouncing Guy](https://vimeo.com/327604220)
 * Aida [Bouncing Witch](https://vimeo.com/327625850)
+* Rida [Bounncing Character](https://drive.google.com/file/d/1EXZ35m4wVZOUIExkNiAfuZH9uhfgr4ND/view?usp=sharing)
