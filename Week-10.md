@@ -11,5 +11,6 @@
 * [5 Great Text Effects](https://www.youtube.com/watch?v=sK50VeGnqeY)
 * [Writing Text w/ Pen + Stroke](https://www.youtube.com/watch?v=LSmDzScPsTY)
 * [5 Quick Expressions](https://www.youtube.com/watch?v=jwh2QcNp_Gs)
-
+#### Exercise:
+* [Rotoscoping Tutorial](https://helpx.adobe.com/after-effects/how-to/rotoscoping.html)
 ###### Student Work:
