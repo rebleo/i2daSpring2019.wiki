@@ -2,8 +2,7 @@
 * 12 Principles Presentation 9 + 10: Timing and Exaggeration - Jihee, Leila
 * Screening: Digital Collage
 * Masks + Keying in AE
-* Go Over Project 3
-
+* Go Over [Project 3](https://github.com/rebleo/i2daSpring2019/blob/master/week09/project3.pdf)
 
 ***
 #### AE Resources:
