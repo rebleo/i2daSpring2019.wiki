@@ -34,3 +34,4 @@
 * Melisa [Bouncing Ball Character](https://dilmen-animation.tumblr.com/post/183890702181/after-effects-homework-combination-of-character)
 * Lennox [Character Exercise](https://vimeo.com/327764230) + [Bouncing Ball Exercise](https://vimeo.com/327590663)
 * Jihee [Bouncing Ball](https://vimeo.com/327973097)
+* Angela [Bouncing Ball](https://vimeo.com/327989425)
