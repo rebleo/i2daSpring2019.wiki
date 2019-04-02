@@ -20,6 +20,10 @@
 #### Timing and Exaggeration Presentation by Jihee and Leila
 * [Timing and Exaggeration](https://docs.google.com/presentation/d/1IVj5JJ29xOmeeoB6Dfx2yVa1GkOPthT6icT66C6yO0k/edit#slide=id.p)
 
+###### Homework:
+* Watch: [Sita Sings the Blues](http://www.sitasingstheblues.com/watch.html) (81 minutes) - Nina Paley, 2009
+* [Share](https://github.com/rebleo/i2daFall2018/wiki/Week-10#student-work): Images from your favorite SStB moments and a few sentences about what you see. 
+* Start working on your AE project - come to class ready to get to work on it. 
 
 ###### Character Animation:
 * Courteney [Bouncing Guy](https://vimeo.com/327604220)
