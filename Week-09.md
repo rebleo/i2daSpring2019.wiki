@@ -19,7 +19,7 @@
 * [How to Mask Behind Objects](https://www.youtube.com/watch?v=AzqUbzmBK4w)
 
 #### Timing and Exaggeration Presentation by Jihee and Leila
-* [Timing and Exaggeration](https://docs.google.com/presentation/d/1IVj5JJ29xOmeeoB6Dfx2yVa1GkOPthT6icT66C6yO0k/edit#slide=id.p)
+* [Timing and Exaggeration](https://docs.google.com/presentation/d/1IVj5JJ29xOmeeoB6Dfx2yVa1GkOPthT6icT66C6yO0k/edit?usp=sharing)
 
 ###### Homework:
 * Sign up for Lynda.com via the [QC Lynda Portal](https://www.qc.cuny.edu/HR/Pages/Lynda.aspx)
