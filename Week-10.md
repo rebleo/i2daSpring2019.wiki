@@ -7,4 +7,9 @@
 ***
 ##### Resources
 * [Combining Compositions](https://www.youtube.com/watch?v=rxLxp3cB29k&pbjreload=10)
+* [Lynda - Intro to Keying](https://www.lynda.com/Photography-tutorials/introduction-keying-After-Effects/112587/595188-4.html)
+* [5 Great Text Effects](https://www.youtube.com/watch?v=sK50VeGnqeY)
+* [Writing Text w/ Pen + Stroke](https://www.youtube.com/watch?v=LSmDzScPsTY)
+* [5 Quick Expressions](https://www.youtube.com/watch?v=jwh2QcNp_Gs)
+
 ###### Student Work:
