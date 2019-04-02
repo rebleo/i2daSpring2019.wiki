@@ -37,4 +37,4 @@
 * Angela [Bouncing Ball](https://vimeo.com/327989425)
 * Ankita [Bouncy Character](https://vimeo.com/328000048)
 * Karina [CharBouncing](https://vimeo.com/328001126) [CharBounce](https://vimeo.com/328001223)
-*Kristine [Rubber Ball](https://vimeo.com/327996215) [Character](https://vimeo.com/328009055)
+* Kristine [Rubber Ball](https://vimeo.com/327996215) [Character](https://vimeo.com/328009055)
