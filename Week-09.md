@@ -26,4 +26,4 @@
 * Jordany [Bouncing Ball](https://vimeo.com/327868890)
 * Refatul [bouncing ball](https://vimeo.com/327876020)
 * Lee [bouncing ball](https://vimeo.com/327930550)
-* Melisa [Bouncing Ball Character](https://dilmen-animation.tumblr.com/post/183890702181/after-effects-homework-combination-of-character)
+* Melisa [Bouncing Ball Character](https://www.tumblr.com/edit/183890702181/?redirect_to=https%3A%2F%2Fdilmen-animation.tumblr.com%2Fpost%2F183890702181%2Fafter-effects-homework-combination-of-character)
