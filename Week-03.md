@@ -31,7 +31,7 @@ Jordany: ![](https://media.giphy.com/media/fCUCWM6cvacEYGj3T1/giphy.gif)
 
 Courteney: ![](https://media.giphy.com/media/7FgI7QHro0UlP1A5HI/giphy.gif)
 
-Refatul: ![](https://webdesignspring2019.files.wordpress.com/2019/02/gif-1.gif?resize=219%2C219)
+Refatul: ![](https://webdesignspring2019.files.wordpress.com/2019/02/gif-1-1.gif)
 
 Ashley: ![](https://media.giphy.com/media/7vA05AIj0aMDzJidma/giphy.gif)
 
