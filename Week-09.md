@@ -23,3 +23,4 @@
 * Mauricio [Bouncing Ball Character](https://vimeo.com/327614388) 
 * Ashley [Bouncing Ball](https://ashleymyersart.wordpress.com/2019/04/02/bouncing-ball-animation/)
 * Liela [Eyes](https://vimeo.com/327865117)[bouncing ball](https://vimeo.com/327865257)
+* Jordany [Bouncing Ball](https://vimeo.com/327868890)
