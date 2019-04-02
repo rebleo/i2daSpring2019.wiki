@@ -21,3 +21,4 @@
 * Aida [Bouncing Witch](https://vimeo.com/327625850)
 * Rida [Bouncing Character](https://drive.google.com/file/d/1EXZ35m4wVZOUIExkNiAfuZH9uhfgr4ND/view?usp=sharing)
 * Mauricio [Bouncing Ball Character](https://vimeo.com/327614388) 
+* Ashley [Bouncing Ball](https://ashleymyersart.wordpress.com/2019/04/02/bouncing-ball-animation/)
