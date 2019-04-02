@@ -14,6 +14,7 @@
   * [Chapter 2.1 - Understanding Keyframe Interpolations](https://www.lynda.com/After-Effects-tutorials/Understanding-keyframe-Interpolations/504060/579355-4.html)
   * [Chapter 2.6 - Understanding Anchor Point Fundamentals](https://www.lynda.com/After-Effects-tutorials/Anchor-point-fundamentals/504060/579360-4.html)
   * [Chapter 2.7 - Parenting](https://www.lynda.com/After-Effects-tutorials/Parenting/504060/579361-4.html)
+* [Lynda - Creating Animated Puppets in AE](https://www.lynda.com/After-Effects-CS5-tutorials/Creating-Animated-Characters-in-After-Effects/83787-2.html), 4 hours
 * [Working w/ Masks](https://vimeo.com/66101243)
 * [How to Mask Behind Objects](https://www.youtube.com/watch?v=AzqUbzmBK4w)
 
