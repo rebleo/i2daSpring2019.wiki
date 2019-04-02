@@ -6,6 +6,8 @@
 
 ***
 #### AE Resources:
+* [Digital Collage Screening](https://github.com/rebleo/i2daSpring2019/blob/master/week09/week09.pdf)
+* [AE Puppet + Camera Notes](https://github.com/rebleo/i2daSpring2019/blob/master/week09/puppet.pdf)
 * [Shape Layers](https://www.youtube.com/watch?v=jEwJYxtBbTw)
 * [Animating w/ Shape Layers](https://www.idearefinery.net/tutorials/animating-with-shape-layers-in-after-effects/)
 * [Lynda - AE Essential Training](https://www.lynda.com/After-Effects-tutorials/Welcome/504060/579344-4.html), 4 hours
