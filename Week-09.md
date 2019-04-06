@@ -1,7 +1,7 @@
 ##### Tuesday April 2
 * 12 Principles Presentation [9 + 10: Timing and Exaggeration - Jihee, Leila](https://github.com/rebleo/i2daSpring2019/blob/master/week09/TimingExaggeration.pdf)
 * Screening: Digital Collage
-* Masks + Keying in AE
+* Puppets, Camera + Lights in AE
 * Go Over [Project 3](https://github.com/rebleo/i2daSpring2019/blob/master/week09/project3.pdf)
 
 ***
