@@ -14,3 +14,4 @@
 #### Exercise:
 * [Rotoscoping Tutorial](https://helpx.adobe.com/after-effects/how-to/rotoscoping.html)
 ###### Student Work:
+* Melisa [Sita Sings the Blues](https://dilmen-animation.tumblr.com/post/184000678191/i-really-enjoyed-the-whole-animation-and-this-was)
