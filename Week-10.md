@@ -18,3 +18,4 @@
 * Rida [SSTHB](https://rida190.blogspot.com/2019/04/sita-sings-blues.html)
 * Liela [Sita](https://artsyfartsyliela.wordpress.com/2019/04/08/sita-sings-the-blues/)
 * Lennox [Sita Sings the Blues response](https://lennoxs-intro-to-animation.tumblr.com/post/184034599715/i-honestly-enjoyed-the-style-that-mimicked-shadow)
+* Karina [Sita Sings the Blues Response](https://kariestsda1.tumblr.com/post/184046816632/the-first-image-i-like-because-it-gives-off-a)
