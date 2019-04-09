@@ -1,6 +1,6 @@
 ##### Tuesday April 9
 * Look at Sita Sings the Blues HW
-* 12 Principles Presentation 11 + 12: Solid Drawing and Appeal - Melisa, Kristine, Jordany
+* 12 Principles Presentation [11 + 12: Solid Drawing and Appeal - Melisa, Kristine, Jordany](https://github.com/rebleo/i2daSpring2019/blob/master/week10/SolidDrawingAppeal.pdf)
 * Screening: Compositing, Masking + Rotoscoping
 * Demo: Compositing, Masking + Rotoscoping
 * Project 3 Studio
