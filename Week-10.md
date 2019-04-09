@@ -1,11 +1,12 @@
 ##### Tuesday April 9
 * Look at Sita Sings the Blues HW
 * 12 Principles Presentation [11 + 12: Solid Drawing and Appeal - Melisa, Kristine, Jordany](https://github.com/rebleo/i2daSpring2019/blob/master/week10/SolidDrawingAppeal.pdf)
-* Screening: Compositing, Masking + Rotoscoping
+* [Screening: Compositing, Masking + Rotoscoping](https://github.com/rebleo/i2daSpring2019/blob/master/week10/week10.pdf)
 * Demo: Compositing, Masking + Rotoscoping
 * Project 3 Studio
 ***
 ##### Resources
+* [class AE demo notes](https://github.com/rebleo/i2daSpring2019/blob/master/week10/aeNotes.pdf)
 * [Combining Compositions](https://www.youtube.com/watch?v=rxLxp3cB29k&pbjreload=10)
 * [Lynda - Intro to Keying](https://www.lynda.com/Photography-tutorials/introduction-keying-After-Effects/112587/595188-4.html)
 * [5 Great Text Effects](https://www.youtube.com/watch?v=sK50VeGnqeY)
