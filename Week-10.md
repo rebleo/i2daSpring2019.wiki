@@ -3,7 +3,7 @@
 * 12 Principles Presentation [11 + 12: Solid Drawing and Appeal - Melisa, Kristine, Jordany](https://github.com/rebleo/i2daSpring2019/blob/master/week10/SolidDrawingAppeal.pdf)
 * [Screening: Compositing, Masking + Rotoscoping](https://github.com/rebleo/i2daSpring2019/blob/master/week10/week10.pdf)
 * Demo: Compositing, Masking + Rotoscoping
-* Project 3 Studio
+* AE + Project 3 Studio
 ***
 ##### Resources
 * [class AE demo notes](https://github.com/rebleo/i2daSpring2019/blob/master/week10/aeNotes.pdf)
