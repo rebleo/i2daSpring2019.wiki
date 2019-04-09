@@ -24,5 +24,4 @@
 * Ashley [Sita Sings the Blues](https://ashleymyersart.wordpress.com/2019/04/09/sita-sings-the-blues/)
 * refatul [ sita sings the blues](https://rasel00.tumblr.com/post/184051486664/i-liked-this-segment-a-lot-because-of-the-morphing)
 * Jordany [Sita sings the blues](https://jiturbide.tumblr.com/post/184051767199/i-really-enjoyed-this-scene-from-sita-sings-the)
-* Ankita [Sita Sings the Blues](https://ankitarashid.wordpress.com/2019/04/09/sita-sings-the-blues/)
-* Aida [Sita Sings the Blues](https://d2317183295.tumblr.com/post/184063324494/i-enjoyed-watching-the-variety-of-art-styles-take)
+*Courteney [Sita sings the blues](https://courteneyartusa.tumblr.com/post/184063288994/the-little-movements-of-everything-makes-the-scene)
