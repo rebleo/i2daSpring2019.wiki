@@ -22,3 +22,4 @@
 * Mauricio [Sita Sings the Blue](https://mauriciogon17.tumblr.com/post/183901583645/i-choose-this-scene-in-the-movie-because-i-found)
 * Ashley [Sita Sings the Blues](https://ashleymyersart.wordpress.com/2019/04/09/sita-sings-the-blues/)
 * refatul [ sita sings the blues](https://rasel00.tumblr.com/post/184051486664/i-liked-this-segment-a-lot-because-of-the-morphing)
+* Jordany [Sita sings the blues](https://jiturbide.tumblr.com/post/184051767199/i-really-enjoyed-this-scene-from-sita-sings-the)
