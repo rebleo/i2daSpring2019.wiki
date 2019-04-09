@@ -14,9 +14,12 @@
 * [5 Quick Expressions](https://www.youtube.com/watch?v=jwh2QcNp_Gs)
 #### Exercise:
 * [Rotoscoping Tutorial](https://helpx.adobe.com/after-effects/how-to/rotoscoping.html)
+***
 #### HW:
 * Create sketches, storyboard and working plan for your after effects project. Be prepared to share + discuss your idea and your AE research so far.
+* [Post](https://github.com/rebleo/i2daSpring2019/wiki/Week-11#project-3-process): A screenshot or short clip from your in process project.
 * Bring any assets or materials you need to work on project 3 next week. 
+***
 ###### Student Work:
 * Melisa [Sita Sings the Blues](https://dilmen-animation.tumblr.com/post/184000678191/i-really-enjoyed-the-whole-animation-and-this-was)
 * Rida [SSTHB](https://rida190.blogspot.com/2019/04/sita-sings-blues.html)
