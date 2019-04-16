@@ -6,6 +6,8 @@
 #### Peer [Vetted](https://www.google.com/search?hl=en&q=Dictionary#dobs=vet) AE Tutorials:
 * 
 *
+##### Homework
+Project 3 - After Effects is due on our first class back from Spring Break on April 30th. Be prepared to screen + critique you + your classmates work. Export your composition(s) at 1920 x 1080 + bring them into Adobe Premiere to cut them together + lay down your sound. Upload your finished piece to Vimeo + post a link to your project here by 12pm the day of class.
 
 ##### Project 3 Process 
 * Mauricio [Project 3 Process](https://mauriciogon17.tumblr.com/post/184132589185/after-effects-project-screen-shots)
