@@ -7,3 +7,4 @@
 * Courteney [Project 3 Pitch](https://courteneyartusa.tumblr.com/post/184225403339/for-my-project-im-going-to-make-my-sisters-dog)
 * Rida [Project 3 so far](https://rida190.blogspot.com/2019/04/project-3-process.html)
 * Lee [Project 3 process](https://drive.google.com/drive/u/5/my-drive)
+* Ashley [Project 3 Pitch](https://ashleymyersart.wordpress.com/2019/04/16/melting-ice-cream/)
