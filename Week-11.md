@@ -14,6 +14,7 @@
 * Mauricio [RotoScope Tutorial](https://www.youtube.com/watch?v=LDIfiBz35ZU&t=820s)
 * Melisa [Looping Paths](https://www.youtube.com/watch?v=Y0i7Wg1XF8w)
 * Ashley [Liquify Animating](https://cgi.tutsplus.com/tutorials/how-to-animate-the-liquify-effect-in-after-effects-tutorial--cms-29376)
+* Jordany [Masking](https://www.youtube.com/watch?v=xR_c0CxXVkE&t=353s)
 ##### Homework
 Project 3 - After Effects is due on our first class back from Spring Break on April 30th. Be prepared to screen + critique you + your classmates work. Export your composition(s) at 1920 x 1080 + bring them into Adobe Premiere to cut them together + lay down your sound. Upload your finished piece to Vimeo + [post a link to your project here](https://github.com/rebleo/i2daSpring2019/wiki/Week-12#project-3---after-effects) by 12pm the day of class.
 
