@@ -6,4 +6,4 @@
 * Mauricio [Project 3 Process](https://mauriciogon17.tumblr.com/post/184132589185/after-effects-project-screen-shots)
 * Courteney [Project 3 Pitch](https://courteneyartusa.tumblr.com/post/184225403339/for-my-project-im-going-to-make-my-sisters-dog)
 * Rida [Project 3 so far](https://rida190.blogspot.com/2019/04/project-3-process.html)
-* Rida [Project 3 so far](https://drive.google.com/drive/u/5/my-drive)
+* Lee [Project 3 so far](https://drive.google.com/drive/u/5/my-drive)
