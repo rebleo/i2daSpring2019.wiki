@@ -11,3 +11,4 @@
 * Melisa [Project 3 Process](https://dilmen-animation.tumblr.com/post/184226478596/my-attempt-at-making-text-appear-as-if-it-is-being)
 * Ankita [Project3 Pitch](https://ankitarashid.wordpress.com/2019/04/16/project-3/)
 * Jihee [Project 3 Pitch + Process](https://jiheekim93.wordpress.com/2019/04/16/project-3-pitch-process/)
+* Kristine [Project 3 Process](https://arts193kc.blogspot.com/2019/04/project-3-process.html)
