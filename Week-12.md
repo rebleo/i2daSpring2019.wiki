@@ -4,3 +4,10 @@
 * Intro to Final
 
 ##### Project 3 - After Effects:
+*
+*
+*
+*
+
+##### Homework:
+Your hw for week 13 is from your storyboards, in Premiere create an animatic of your final with sound. Export it + upload to Vimeo. Post a link here before 12pm the day of class. Be prepared to screen + critique your final project animatic. 
