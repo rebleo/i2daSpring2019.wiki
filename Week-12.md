@@ -1,7 +1,8 @@
 #### Tuesday April 30
 * Project 3 Critique
 * Screening: Animatics
-* Intro to Final
+* Intro to Final + Pitchs
+* Work on final project storyboard // animatic
 
 ##### Project 3 - After Effects:
 *
