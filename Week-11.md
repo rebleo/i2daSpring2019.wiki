@@ -4,7 +4,7 @@
 * Before the end of class today everyone must post a link to an After Effects Tutorial **you found** that you think is useful for other students to see. Post the title or description of the tutorial by your name below.
 
 #### Peer [Vetted](https://www.google.com/search?hl=en&q=Dictionary#dobs=vet) AE Tutorials:
-* Ankita [Rigging & Puppet Pin Tutorial](https://www.youtube.com/watch?v=F_BmqyF7BJI_)
+* Ankita [Rigging & Puppet Pin Tutorial](https://www.youtube.com/watch?v=F_BmqyF7BJI_) ||
 [Camera Tool Tutorial](https://www.youtube.com/watch?v=Axa38beTBvo)
 * Lennox [2.5D Effect Tutorial](https://www.youtube.com/watch?v=7Zf07_8qK6Y)
 ##### Homework
