@@ -9,6 +9,8 @@
 * Lennox [2.5D Effect Tutorial](https://www.youtube.com/watch?v=7Zf07_8qK6Y)
 * Jihee [Puppet Master VFX](https://www.youtube.com/watch?v=aXxh6OsamhY)
 * Kristine [Animating Complex Hair Movement/Flowing Hair](https://www.youtube.com/watch?v=oiEjz_-8wfk)
+* Rida [How to Fit, Scale, Resize a Video in After Effects CC](https://www.youtube.com/watch?v=qNDgCQHkYQc)
+
 ##### Homework
 Project 3 - After Effects is due on our first class back from Spring Break on April 30th. Be prepared to screen + critique you + your classmates work. Export your composition(s) at 1920 x 1080 + bring them into Adobe Premiere to cut them together + lay down your sound. Upload your finished piece to Vimeo + [post a link to your project here](https://github.com/rebleo/i2daSpring2019/wiki/Week-12#project-3---after-effects) by 12pm the day of class.
 
