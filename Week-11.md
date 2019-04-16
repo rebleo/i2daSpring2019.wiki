@@ -34,3 +34,4 @@ So the wifi in our classroom is terrible + we're going spend a great deal of tim
 * Jihee [Project 3 Pitch + Process](https://jiheekim93.wordpress.com/2019/04/16/project-3-pitch-process/)
 * Kristine [Project 3 Process](https://arts193kc.blogspot.com/2019/04/project-3-process.html)
 * Lennox [Project 3 screenshots](https://i.gyazo.com/3a2b144a6088e20c19afcfb5e77a44bd.png) [Project 3 screenshot](https://i.gyazo.com/6ce55c249510b9b002f9ddb94cdc29d6.png)
+* Refatul [project 3 process](https://webdesignspring2019.files.wordpress.com/2019/04/screen-shot-2019-04-16-at-5.04.21-pm.png)
