@@ -12,6 +12,7 @@
 * Rida [How to Fit, Scale, Resize a Video in After Effects CC](https://www.youtube.com/watch?v=qNDgCQHkYQc)
 * Refatul [Motion Graphics Techniques](https://www.youtube.com/watch?v=9bnOVV3EBC8)
 * Mauricio [RotoScope Tutorial](https://www.youtube.com/watch?v=LDIfiBz35ZU&t=820s)
+* Melisa [Looping Paths](https://www.youtube.com/watch?v=Y0i7Wg1XF8w)
 ##### Homework
 Project 3 - After Effects is due on our first class back from Spring Break on April 30th. Be prepared to screen + critique you + your classmates work. Export your composition(s) at 1920 x 1080 + bring them into Adobe Premiere to cut them together + lay down your sound. Upload your finished piece to Vimeo + [post a link to your project here](https://github.com/rebleo/i2daSpring2019/wiki/Week-12#project-3---after-effects) by 12pm the day of class.
 
