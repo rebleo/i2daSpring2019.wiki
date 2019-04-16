@@ -1,6 +1,11 @@
 #### Tuesday April 16
 * Project 3 Pitch + Process
 * Project 3 Studio
+* Before the end of class today everyone must post a link to an After Effects Tutorial **you found** that you think is useful for other students to see. Post the title or description of the tutorial by your name below.
+
+#### Peer [Vetted](https://www.google.com/search?hl=en&q=Dictionary#dobs=vet) AE Tutorials:
+* 
+*
 
 ##### Project 3 Process 
 * Mauricio [Project 3 Process](https://mauriciogon17.tumblr.com/post/184132589185/after-effects-project-screen-shots)
