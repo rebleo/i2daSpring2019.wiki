@@ -6,6 +6,7 @@
 * Mauricio [Project 3 Process](https://mauriciogon17.tumblr.com/post/184132589185/after-effects-project-screen-shots)
 * Courteney [Project 3 Pitch](https://courteneyartusa.tumblr.com/post/184225403339/for-my-project-im-going-to-make-my-sisters-dog)
 * Rida [Project 3 so far](https://rida190.blogspot.com/2019/04/project-3-process.html)
+* Eddie [Project3 Pitch](https://eclecticeddie.tumblr.com/post/184230100178/similarly-to-the-film-we-watched-last-week-sita)
 * Lee [Project 3 process](https://drive.google.com/drive/u/5/my-drive)
 * Ashley [Project 3 Pitch](https://ashleymyersart.wordpress.com/2019/04/16/melting-ice-cream/)
 * Melisa [Project 3 Process](https://dilmen-animation.tumblr.com/post/184226478596/my-attempt-at-making-text-appear-as-if-it-is-being)
