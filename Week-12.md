@@ -18,5 +18,6 @@
 * Melisa [Seaside](https://vimeo.com/333219739)
 * Lennox [okay](https://vimeo.com/332994868)
 * Courteney [Good Boy Awards](https://vimeo.com/332870855)
+* Ankita [Diamonds]
 ##### Homework:
 Your hw for week 13 is from your storyboards, in Premiere create an animatic of your final with sound. Export it + upload to Vimeo. Post a link here before 12pm the day of class. Be prepared to screen + critique your final project animatic. 
