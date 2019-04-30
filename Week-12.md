@@ -13,6 +13,7 @@
 * Aida [Where Am I Going?](https://vimeo.com/333256828)
 * Jordany [el Fin](https://vimeo.com/333257061)
 * Kristine [Wave](https://vimeo.com/333300991)
+* Rida [ChrisRock-Pork&Religion] (https://drive.google.com/file/d/1aahLgY5VjFQItNAmA7djpBc75l1kn_NR/view?usp=sharing)
 
 ##### Homework:
 Your hw for week 13 is from your storyboards, in Premiere create an animatic of your final with sound. Export it + upload to Vimeo. Post a link here before 12pm the day of class. Be prepared to screen + critique your final project animatic. 
