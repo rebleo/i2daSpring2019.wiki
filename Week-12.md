@@ -7,7 +7,7 @@
 ##### Project 3 - After Effects:
 * Liela [The Mojito Trip](https://vimeo.com/332866254)
 * Mauricio [The Amazing Spin-Man](https://vimeo.com/332832017)
-*
+* Angela [Extraterrestrial ](https://vimeo.com/333243478)
 *
 
 ##### Homework:
