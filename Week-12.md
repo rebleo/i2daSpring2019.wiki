@@ -9,7 +9,7 @@
 * Mauricio [The Amazing Spin-Man](https://vimeo.com/332832017)
 * Angela [Extraterrestrial ](https://vimeo.com/333243478)
 * Refatul [wow](https://vimeo.com/333252440) [fly](https://vimeo.com/333252619)
-* Karina [School Trippy](https://vimeo.com/333254508)
+* Karina [H E Y !](https://vimeo.com/333254508)
 
 ##### Homework:
 Your hw for week 13 is from your storyboards, in Premiere create an animatic of your final with sound. Export it + upload to Vimeo. Post a link here before 12pm the day of class. Be prepared to screen + critique your final project animatic. 
