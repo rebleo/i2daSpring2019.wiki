@@ -24,3 +24,4 @@
 Your hw for week 13 is from your storyboards, in Premiere create an animatic of your final with sound. Export it + upload to Vimeo. Post a link here before 12pm the day of class. Be prepared to screen + critique your final project animatic. 
 * Please fill out a course evaluation before May 15 - find the link here: http://www.qc.cuny.edu/evaluate
 * Melisa [Animatic](https://vimeo.com/334483415)
+* Mauricio [Animatic](https://vimeo.com/334543630)
