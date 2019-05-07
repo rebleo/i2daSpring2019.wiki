@@ -27,3 +27,4 @@ Your hw for week 13 is from your storyboards, in Premiere create an animatic of 
 * Mauricio [Animatic](https://vimeo.com/334543630)
 * Aida [Animatic](https://vimeo.com/334583768)
 * Jordany [Animatic](https://vimeo.com/334677911)
+* Eddie [Animatic](https://vimeo.com/334694658)
