@@ -25,3 +25,4 @@ Your hw for week 13 is from your storyboards, in Premiere create an animatic of 
 * Please fill out a course evaluation before May 15 - find the link here: http://www.qc.cuny.edu/evaluate
 * Melisa [Animatic](https://vimeo.com/334483415)
 * Mauricio [Animatic](https://vimeo.com/334543630)
+* Aida [Animatic](https://vimeo.com/334583768)
