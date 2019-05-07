@@ -30,3 +30,4 @@ Your hw for week 13 is from your storyboards, in Premiere create an animatic of 
 * Eddie [Animatic](https://vimeo.com/334694658)
 * Karina [Bumper Reel Animatic](https://vimeo.com/user89051734/review/334719996/660fd37b49)
 * Kristine [Animatic](https://vimeo.com/334725965)
+* Courteney [anamatic](https://vimeo.com/user92530099/review/334567428/4bacd83b5c)
