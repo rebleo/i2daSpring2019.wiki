@@ -20,6 +20,7 @@
 * Lennox [okay](https://vimeo.com/332994868)
 * Courteney [Good Boy Awards](https://vimeo.com/332870855)
 * Ankita [Diamonds](https://vimeo.com/333401608)
+* Ashley [Don't Forget Your Umbrella](https://vimeo.com/334749210)
 ##### Homework:
 Your hw for week 13 is from your storyboards, in Premiere create an animatic of your final with sound. Export it + upload to Vimeo. Post a link here before 12pm the day of class. Be prepared to screen + critique your final project animatic. 
 * Please fill out a course evaluation before May 15 - find the link here: http://www.qc.cuny.edu/evaluate
