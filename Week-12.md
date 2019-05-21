@@ -13,7 +13,7 @@
 * Aida [Where Am I Going?](https://vimeo.com/333256828)
 * Jordany [el Fin](https://vimeo.com/333257061)
 * Jihee [Clubber Skeleton](https://vimeo.com/333364661)
-* Kristine [Wave](https://vimeo.com/337491005)
+* Kristine [Wave](https://vimeo.com/337491153)
 * Eddie [Cher](https://vimeo.com/333297845)
 * Rida [ChrisRock-Pork&Religion](https://drive.google.com/file/d/1aahLgY5VjFQItNAmA7djpBc75l1kn_NR/view?usp=sharing)
 * Melisa [Seaside](https://vimeo.com/333380506)
