@@ -6,7 +6,7 @@ Pick a piece of audio that you would like to animate. This can be whatever you w
 Create a 10 second bumper to put at the beginning and a 5 second bumper to put at the end of your reel. This will include your name and should communicate who you are as a creative.   
 #### Final Projects:
 * Rida [Animatic]
-* Kristine 
+* Kristine [Bumper Reel](https://vimeo.com/337491005)
 * Courteney
 * Aida
 * Melisa [What's Your Floor?](https://vimeo.com/337219585)
