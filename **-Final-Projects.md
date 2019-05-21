@@ -10,7 +10,7 @@ Create a 10 second bumper to put at the beginning and a 5 second bumper to put a
 * Courteney
 * Aida
 * Melisa
-* Mauricio [Demo Reel Full V1](https://vimeo.com/336131548) [Demo Short V1](https://vimeo.com/336993192)   [Demo Reel Full V2](https://vimeo.com/336365931) [DemoShort V2] (https://vimeo.com/336993088)
+* Mauricio [Demo Reel Full V1](https://vimeo.com/336131548) [Demo Short V1](https://vimeo.com/336993192) [Demo Reel Full V2](https://vimeo.com/336365931) [DemoShort V2] (https://vimeo.com/336993088)
 * Liela [Boogie Wonderland Animated](https://vimeo.com/337392830)
 * Lennox
 * Refatul
