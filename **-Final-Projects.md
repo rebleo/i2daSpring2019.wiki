@@ -15,7 +15,7 @@ Create a 10 second bumper to put at the beginning and a 5 second bumper to put a
 * Liela [Boogie Wonderland Animated](https://vimeo.com/337392830)
 * Lennox [Both Bumpers](https://vimeo.com/336812141) & [Demo Reel Mock-up](https://vimeo.com/337439118)
 * Refatul [final](https://vimeo.com/337465312)
-* Jordany
+* Jordany [Final](https://vimeo.com/337582424)
 * Jihee [Heartbreak](https://vimeo.com/337536559)
 * Eddie [Reel](https://vimeo.com/337573198)
 * Ashley [Final Animation](https://vimeo.com/337432572)
