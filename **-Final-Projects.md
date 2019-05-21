@@ -20,6 +20,6 @@ Create a 10 second bumper to put at the beginning and a 5 second bumper to put a
 * Eddie [Reel](https://vimeo.com/337573198)
 * Ashley [Final Animation](https://vimeo.com/337432572)
 * Karina [KEPB Bumper Reel](https://vimeo.com/337431665)
-* Ankita
+* Ankita [Final Project](https://vimeo.com/337511036)
 * Lee (Leesang)
 * Angela [Final](https://vimeo.com/337446826)
