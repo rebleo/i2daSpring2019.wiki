@@ -22,4 +22,4 @@ Create a 10 second bumper to put at the beginning and a 5 second bumper to put a
 * Karina [KEPB Bumper Reel](https://vimeo.com/337431665)
 * Ankita
 * Lee (Leesang)
-* Angela (Chin Yu)
+* Angela [Final](https://vimeo.com/337446826)
