@@ -18,7 +18,7 @@ Create a 10 second bumper to put at the beginning and a 5 second bumper to put a
 * Jordany
 * Jihee [Heartbreak](https://vimeo.com/337536559)
 * Eddie [Reel](https://vimeo.com/337573198)
-* Ashley
+* Ashley [Final Animation](https://vimeo.com/337432572)
 * Karina [KEPB Bumper Reel](https://vimeo.com/337431665)
 * Ankita
 * Lee (Leesang)
