@@ -1,7 +1,7 @@
 #### Final Projects
 Choose one of the following to create in AE:
 
-Pick a piece of audio that you would like to animate. This can be whatever you want, but keep in mind the length, scope and style of the the animation.
+Pick a piece of audio that you would like to animate. This can be whatever you want, but keep in mind the length, scope and style of the animation.
 
 Create a 10 second bumper to put at the beginning and a 5 second bumper to put at the end of your reel. This will include your name and should communicate who you are as a creative.   
 #### Final Projects:
@@ -19,7 +19,7 @@ Create a 10 second bumper to put at the beginning and a 5 second bumper to put a
 * Jihee
 * Eddie
 * Ashley
-* Karina
+* Karina [KEPB Bumper Reel](https://vimeo.com/337431665)
 * Ankita
 * Lee (Leesang)
 * Angela (Chin Yu)
